@@ -19,6 +19,8 @@
   --cell:#0E0F11;
   --line:#232529;
   --line-hi:#33363C;
+  --plate-old:#4A4E56;
+  --plate-ghost:#6B7079;
   --text:#F7F7F8;
   --muted:#8B929C;
   --faint:#565C66;
@@ -283,6 +285,39 @@ h1{font-size:28px;font-weight:800;letter-spacing:-.03em;margin:6px 0 2px;line-he
 .scorecard .n{font-family:var(--fn);font-size:54px;font-weight:800;color:var(--amber);letter-spacing:-.04em;line-height:1}
 .scorecard .m{font-size:13px;color:var(--muted);margin-top:10px}
 
+/* ---------- kas haritasi ---------- */
+.bmwrap{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 10px 12px;margin:0 0 14px}
+.hcard .bmwrap{background:none;border:none;padding:10px 0 6px;margin:0}
+.bmhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:0 6px 8px}
+.bmhead span{font-size:15px;font-weight:700}
+.bmhead small{font-size:11px;color:var(--muted)}
+.bmfigs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.bmfigs figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+.bmfigs figcaption{font-size:10.5px;font-weight:700;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.bmfig{width:100%;max-width:172px;height:auto;display:block}
+.bmm{cursor:pointer}
+.bmlegs{display:flex;flex-wrap:wrap;justify-content:center;gap:5px 12px;font-size:11px;color:var(--muted);margin:10px 0}
+.bmleg{display:inline-flex;align-items:center;gap:5px}
+.bmleg i{width:11px;height:11px;border-radius:3px;display:inline-block}
+.bmpanel{background:var(--cell);border:1px solid var(--line);border-radius:13px;padding:12px 13px;margin:0 4px}
+.bmhint{font-size:12.5px;color:var(--muted);text-align:center}
+.bmph{display:flex;align-items:center;gap:9px}
+.bmph i{width:13px;height:13px;border-radius:4px;flex:none}
+.bmph b{flex:1;font-size:14.5px}
+.bmph span{font-family:var(--fn);font-size:12.5px;font-weight:700}
+.bmph button{width:36px;height:36px;border-radius:9px;background:var(--card-2);color:var(--muted);font-size:17px;font-weight:700}
+.bmpr{display:flex;justify-content:space-between;gap:8px;padding-top:8px;margin-top:8px;border-top:1px solid var(--line);font-size:12.5px}
+.bmpr span:last-child{color:var(--muted);white-space:nowrap}
+.bmpr b{color:var(--text);font-family:var(--fn)}
+.bmpe{font-size:12.5px;color:var(--muted);margin-top:8px}
+.bmrow{display:grid;grid-template-columns:110px 1fr 38px;gap:10px;align-items:center;padding:8px 0;font-size:13px;cursor:pointer}
+.bmrow b{font-family:var(--fn);text-align:right}
+.bmbar{height:8px;background:var(--card-2);border-radius:99px;overflow:hidden}
+.bmbar i{display:block;height:100%;border-radius:99px}
+.bmidle{font-size:12px;color:var(--muted);padding:10px 0 4px;border-top:1px solid var(--line);margin-top:4px}
+.bmidle b{color:var(--text)}
+.bmnote{font-size:11.5px;color:var(--muted);line-height:1.5;margin:8px 4px 16px}
+
 /* ---------- done ---------- */
 .donewrap{padding:34px 0 8px;text-align:center}
 .donebadge{width:130px;height:130px;margin:0 auto 22px;position:relative;display:grid;place-items:center}
@@ -464,6 +499,46 @@ body.resting #app{padding-bottom:calc(var(--nav-h) + 110px)}
   color:var(--faint);background:var(--cell);border:1px solid var(--line)}
 .pmodes button.on{color:#3A2604;background:var(--amber);border-color:var(--amber)}
 .wuplates{font-size:11px;color:var(--faint);margin:-6px 0 14px;line-height:1.7;font-family:var(--fn)}
+.wucard{padding:12px 13px 13px;margin:4px 0 6px}
+.wucard .pfoot{display:flex;align-items:center;gap:10px}
+.wucard .pfoot label{flex:1}
+.wutabs{display:grid;gap:6px;margin-bottom:12px}
+.wutab{min-height:50px;border-radius:12px;background:var(--cell);border:1px solid var(--line);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 4px;color:var(--text)}
+.wutab .t{font-size:11.5px;font-weight:800}
+.wutab .v{font-family:var(--fn);font-size:12.5px;font-weight:700;color:var(--muted)}
+.wutab.on{background:var(--amber);border-color:var(--amber);color:#3A2604}
+.wutab.on .v{color:#3A2604}
+.wuhead{display:flex;justify-content:space-between;align-items:flex-end;gap:10px}
+.wubig{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.wubig .kg{font-family:var(--fn);font-size:26px;font-weight:800;color:var(--amber);letter-spacing:-.02em}
+.wubig .kg i{font-style:normal;font-size:12px;font-weight:700;color:var(--muted);margin-left:3px}
+.wubig .rp{font-family:var(--fn);font-size:14px;font-weight:700;color:var(--muted)}
+.wuside{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.wuside .k{font-size:9px;letter-spacing:.14em;font-weight:800;color:var(--muted)}
+.wuside .v{font-family:var(--fn);font-size:15px;font-weight:700;color:var(--text)}
+.wubar{margin:6px 0 4px}
+.wuact{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:2px 0 10px}
+.wuact .verb{font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--amber);margin-right:2px}
+.wuchip{background:var(--amber);color:#3A2604;font-family:var(--fn);font-size:15px;font-weight:800;padding:5px 10px;border-radius:8px}
+.wuact .cnt{font-size:11px;color:var(--muted);margin-left:2px}
+.wuleg{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-bottom:10px}
+.wuleg span{display:flex;align-items:center;gap:6px}
+.wuleg .sw{width:11px;height:11px;border-radius:3px;display:inline-block;box-sizing:border-box}
+.wuleg .sw.old{background:var(--plate-old)} .wuleg .sw.new{background:var(--amber)}
+.wuleg .sw.ghost{border:1.5px dashed var(--plate-ghost)}
+.wunext{width:100%;min-height:46px;border-radius:13px;background:var(--amber);color:#17130A;
+  font-size:14px;font-weight:800;margin-top:4px}
+.wunext:active{background:var(--amber-hi)}
+.bumpbox{background:rgba(74,222,128,.07);border:1px solid rgba(74,222,128,.35);border-radius:14px;
+  padding:12px 14px;margin:0 0 12px}
+.bumpbox .bt{font-size:14px;font-weight:800;color:var(--green);margin-bottom:4px}
+.bumpbox .bs{font-size:12.5px;color:var(--text);line-height:1.5;margin-bottom:10px}
+.bumpbox .bs b{font-family:var(--fn);color:var(--amber)}
+.bumpbox .bb{display:flex;gap:8px}
+.bumpbox .bb button{flex:1;min-height:44px;border-radius:12px;font-size:13.5px;font-weight:800}
+.bumpbox .yes{background:var(--green);color:#06210F}
+.bumpbox .no{background:var(--cell);border:1px solid var(--line-hi);color:var(--text)}
 .hdelta{display:flex;align-items:center;gap:5px;font-size:11px;margin:2px 0 0}
 .hdelta.up{color:var(--green)} .hdelta.dn{color:var(--red)} .hdelta.same{color:var(--faint)}
 .hnote{font-size:10.5px;color:var(--faint);line-height:1.4;margin-top:3px}
@@ -535,6 +610,16 @@ function pf(v){ return parseFloat(String(v==null?"":v).trim().replace(",","."));
    EN/FI sozlugu I18N'de (dosyanin sonunda). Sozlukte yoksa Turkce gorunur
    ve window.__i18nMissing'e eklenir (gelistirme/test icin).
    ========================================================= */
+/* Hata ayiklama: son JS hatalari (Ayarlar › iOS durumu'nda gorunur) */
+const jsErrors = [];
+window.addEventListener("error", e => { jsErrors.push((e.message||"hata")+" @"+(e.lineno||"?")); if(jsErrors.length>10) jsErrors.shift(); });
+window.addEventListener("unhandledrejection", e => { jsErrors.push("promise: "+String(e.reason&&e.reason.message||e.reason)); if(jsErrors.length>10) jsErrors.shift(); });
+/* iOS uygulamasinin icinde mi calisiyoruz? (native kopru — ayrinti: REST TIMER) */
+const NATIVE = !!(window.__NATIVE__ && window.webkit && window.webkit.messageHandlers && window.webkit.messageHandlers.antreman);
+function native(type, payload){
+  if(!NATIVE) return;
+  try{ window.webkit.messageHandlers.antreman.postMessage(Object.assign({type}, payload||{})); }catch(e){}
+}
 const LANGS = {tr:"Türkçe", en:"English", fi:"Suomi"};
 const LOCALE = {tr:"tr-TR", en:"en-GB", fi:"fi-FI"};
 let LANG = "tr";
@@ -1026,6 +1111,7 @@ const EX_NAMES = {
 const ARCH_WORD = {tr:"arşiv", en:"archived", fi:"arkistoitu"};
 function applyLang(){
   if(!LANGS[LANG]) LANG = "tr";
+  native("lang", {lang: LANG});
   CUES = ({tr:CUES_TR, en:CUES_EN, fi:CUES_FI})[LANG];
   ORDER.forEach(k => { PROGRAM[k].name = T("Antrenman") + " " + k; });
   const nm = e => { if(EX_NAMES[e.id]) e.n = EX_NAMES[e.id][LANG]; };
@@ -1075,7 +1161,11 @@ const blank = () => ({
 let S = blank();
 
 function load(){
-  try{ const r = localStorage.getItem(KEY); if(r) S = Object.assign(blank(), JSON.parse(r)); }
+  let r = null;
+  try{ r = localStorage.getItem(KEY); }catch(e){ console.warn(e); }
+  /* iOS uygulamasi: localStorage bos ama dosya yedegi varsa oradan geri yukle */
+  if(!r && typeof window.__nativeBackup === "string" && window.__nativeBackup) r = window.__nativeBackup;
+  try{ if(r) S = Object.assign(blank(), JSON.parse(r)); }
   catch(e){ console.warn(e); }
 }
 let storageOK = true;
@@ -1087,11 +1177,28 @@ function checkStorage(){
   }catch(e){ storageOK = false; }
   return storageOK;
 }
+/* iOS uygulamasi: her kaydin bir kopyasi telefonda dosyaya da yazilir (Dosyalar > Antrenman). */
+let nbTimer = null, nbPending = null;
+function nativeBackup(json){
+  if(!NATIVE) return;
+  nbPending = json;
+  if(nbTimer) return;
+  nbTimer = setTimeout(()=>{ nbTimer = null; if(nbPending){ native("saveState", {json: nbPending}); nbPending = null; } }, 800);
+}
+function flushNativeBackup(){
+  if(!NATIVE || !nbPending) return;
+  if(nbTimer){ clearTimeout(nbTimer); nbTimer = null; }
+  native("saveState", {json: nbPending}); nbPending = null;
+}
+document.addEventListener("visibilitychange", ()=>{ if(document.hidden) flushNativeBackup(); });
+window.addEventListener("pagehide", flushNativeBackup);
 let liveRestored = false;   // restoreLiveSession() calisana kadar S.live'a dokunma
 function save(){
   try{
     if(liveRestored) S.live = live;   // aktif antrenmani da yaz
-    localStorage.setItem(KEY, JSON.stringify(S));
+    const json = JSON.stringify(S);
+    localStorage.setItem(KEY, json);
+    nativeBackup(json);
     storageOK = true;
     return true;
   }
@@ -1195,9 +1302,13 @@ function seedWeights(tests){
 /* Tek karar merkezi — hem canli ilerleme (progress()) hem gecmisteki
    "neden degisti" notu (decisionNote()) buradan besleniyor, ikisi arasinda
    mantik sapmasi olmasin diye. */
-function progressDecision(ex, reps, rpeArr, cur){
+/* ctx (istege bagli): {entry} — kararin ait oldugu gecmis kaydi (S.sessions
+   icindeki nesne). entry:null = henuz kaydedilmemis, gecmisin sonuna gelecek
+   seans (antrenman bitirilirken). Verilmezse "kolay seri" 0 sayilir. */
+function progressDecision(ex, reps, rpeArr, cur, ctx){
   if(cur === undefined) cur = S.weights[ex.id];
-  const d = progressDecisionRaw(ex, reps, rpeArr, cur);
+  const streak = ctx && ctx.entry !== undefined ? easyStreakBefore(ex, ctx.entry) : 0;
+  const d = progressDecisionRaw(ex, reps, rpeArr, cur, streak);
   /* Pinli makinede kilo listesi tanimliysa sonucu gercek pime oturt */
   const l = ladderOf(ex);
   if(l && d.weight != null && cur != null && d.tier !== "coarse_step_up"){
@@ -1206,7 +1317,81 @@ function progressDecision(ex, reps, rpeArr, cur){
   }
   return d;
 }
-function progressDecisionRaw(ex, reps, rpeArr, cur){
+/* ---- "KOLAY GELDI" --------------------------------------------------
+   Bir agirlik uzun suredir RPE 6'da kaliyorsa 2.5 kg'lik adimlar gercek
+   seviyeye haftalarca yetisemez. Kolay seans: tum setler hedefi tuttu ve
+   ortalama RPE dusuk. Arka arkaya kolay seanslarda artis buyur:
+   1. kolay seans +%10, 2. +%15, 3. ve sonrasi +%20 (her zaman en az 2 adim).
+   Kapsam: sec, sec4, acc. main haric (AMRAP seti zaten bunu yapiyor);
+   kaba kademeli pinli makineler haric (orada tekrar merdiveni var). */
+const EASY = { secRpe: 6.5, accRpe: 7, pct: [0.10, 0.15, 0.20], bumpRpe: 6, bumpPct: 0.15, maxBumps: 2 };
+function easyCriteria(ex, reps, rpeArr, cur){
+  if(!(ex.type === "sec" || ex.type === "sec4" || ex.type === "acc")) return false;
+  if(ex.type === "acc" && isCoarse(ex, cur)) return false;
+  const rs = (reps || []).slice(0, ex.sets);
+  if(rs.length < ex.sets || rs.some(r => r == null)) return false;
+  const rv = (rpeArr || []).slice(0, ex.sets).filter(v => v != null);
+  if(rv.length < 2) return false;                     // tek RPE'den karar verme
+  const avg = rv.reduce((a,b)=>a+b,0) / rv.length;
+  if(ex.type === "acc"){
+    const minReps = ex.min != null ? ex.min : Math.ceil((ex.total||0) / ex.sets);
+    const maxReps = ex.max != null ? ex.max : minReps;
+    return rs.every(r => r >= Math.max(minReps, maxReps - 1)) && avg <= EASY.accRpe + 1e-9;
+  }
+  return rs.every(r => r >= ex.target) && avg <= EASY.secRpe + 1e-9;
+}
+/* entry'den ONCEKI, ayni harekete ait arka arkaya kolay seans sayisi.
+   entry null / bulunamazsa: gecmisin sonundan geriye sayar. */
+function easyStreakBefore(ex, entry){
+  let idx = entry ? S.sessions.findIndex(s => s.entries && s.entries[ex.id] === entry) : -1;
+  if(idx < 0) idx = S.sessions.length;
+  let n = 0;
+  for(let j = idx - 1; j >= 0 && n < 5; j--){
+    const e = S.sessions[j].entries && S.sessions[j].entries[ex.id];
+    if(!entryUsable(e)) continue;
+    if(easyCriteria(ex, e.reps, e.rpe, e.kg)) n++; else break;
+  }
+  return n;
+}
+/* Makinede gercekten kurulabilen EN YAKIN deger (plaka ya da pim adimi).
+   Pim listesi varsa dokunmaz (progressDecision sonucu zaten pime oturtur). */
+function minPlate(){ return Math.min(...plateSet()); }
+function loadStep(ex, cur){
+  const lt = loadTypeOf(ex.id);
+  if(lt === "off") return stepOf(ex, cur) || 2.5;
+  return lt === "single" ? minPlate() : minPlate()*2;
+}
+function loadableRound(ex, w, cur){
+  if(ladderOf(ex)) return w;
+  const st = loadStep(ex, cur);
+  return r2(Math.round(w/st + 1e-9) * st);
+}
+function easyJump(ex, cur, streak){
+  const pct = EASY.pct[Math.min(streak, EASY.pct.length - 1)];
+  const w = Math.max(loadableRound(ex, cur*(1+pct), cur), r2(cur + incOf(ex)*2));
+  return {weight:w, pct};
+}
+/* Seans ici oneri: ilk set RPE <= 6 ise kalan setler icin +%15 */
+function bumpTarget(ex, kg){
+  if(kg == null) return null;
+  const l = ladderOf(ex);
+  if(l){
+    const ups = l.filter(x => x > kg + 0.001);
+    return ups.length ? nearestRung(ups, kg*(1+EASY.bumpPct)) : null;
+  }
+  return Math.max(loadableRound(ex, kg*(1+EASY.bumpPct), kg), r2(kg + incOf(ex)));
+}
+function canOfferBump(ex, en){
+  if(!(ex.type === "sec" || ex.type === "sec4" || ex.type === "acc")) return false;
+  if(ex.type === "acc" && isCoarse(ex, en.kg)) return false;
+  if(en.kg == null || en.noBump || (en.bumps||0) >= EASY.maxBumps) return false;
+  if(en.reps[0] == null || en.rpe[0] == null || en.rpe[0] > EASY.bumpRpe) return false;
+  if(en.reps.slice(1).some(r => r != null)) return false;   // sadece ilk setten sonra
+  const need = ex.type === "acc" ? (ex.min != null ? ex.min : Math.ceil((ex.total||0)/ex.sets)) : ex.target;
+  return en.reps[0] >= need;
+}
+
+function progressDecisionRaw(ex, reps, rpeArr, cur, streak){
   if(cur == null) return {weight:null, tier:"nodata"};
   const inc = incOf(ex);
   const rpeVals = (rpeArr||[]).filter(v=>v!=null);
@@ -1242,6 +1427,10 @@ function progressDecisionRaw(ex, reps, rpeArr, cur){
       const floor = cur + inc*2;
       const weight = Math.max(Math.min(est, cap), floor);
       return {weight, tier:"recalibrate", last, ratio, avgRpe, est, cap};
+    }
+    if(easyCriteria(ex, reps, rpeArr, cur)){
+      const j = easyJump(ex, cur, streak || 0);
+      return {weight:j.weight, tier:"easy_jump", pct:j.pct, streak:(streak||0)+1, last, ratio, avgRpe};
     }
     /* Hedefin 2-3 kati — RPE ne olursa olsun cift artis, tekrar sayisi
        kendi basina yeterli bir sinyal. */
@@ -1305,6 +1494,10 @@ function progressDecisionRaw(ex, reps, rpeArr, cur){
       return {weight:cur, tier:"acc_missed", sum, minReps, worst, avgRpe};
     }
     const worst = Math.min(...filled);
+    if(easyCriteria(ex, reps, rpeArr, cur)){
+      const j = easyJump(ex, cur, streak || 0);
+      return {weight:j.weight, tier:"easy_jump", pct:j.pct, streak:(streak||0)+1, sum, minReps, maxReps, worst, avgRpe};
+    }
     const repPos = maxReps > minReps ? Math.max(0, Math.min(1, (worst-minReps)/(maxReps-minReps))) : 1;
     const rpePos = avgRpe != null ? Math.max(0, Math.min(1, (10-avgRpe)/4)) : repPos;
     const score = 0.4*repPos + 0.6*rpePos;
@@ -1339,12 +1532,124 @@ function nextTargetReps(ex){
   return ex.min != null ? ex.min : null;
 }
 
-function warmups(ex){
-  const w = S.weights[ex.id];
-  if(w == null) return [];
-  if(ex.type === "main") return [0.6,0.7,0.85].map(p => mround(w*p,2.5)).filter(x=>x>=2.5);
-  if(ex.type === "sec" || ex.type === "sec4") return [0.5,0.75].map(p => mround(w*p,2.5)).filter(x=>x>=2.5);
+/* =========================================================
+   ISINMA — "SADECE EKLE"
+   Isinma agirliklari yuzdeyle degil, calisma agirliginin PLAKA DIZILIMINDEN
+   turetilir: once agir plakalar takilir, her isinma o dizilimin ilk birkac
+   plakasidir. Isinmadan calismaya gecerken sadece plaka EKLENIR, hic
+   cikarilmaz; toplam plaka hareketi calisma setindeki plaka sayisina iner.
+   main: en fazla 2 isinma (~%40-72 ve ~%75-93), sec/sec4: 1 isinma (~%40-78),
+   acc: isinma yok.
+   ========================================================= */
+const WU_RULES = {
+  main: [ {lo:0.40, hi:0.72, ideal:0.55}, {lo:0.75, hi:0.93, ideal:0.85} ],
+  sec:  [ {lo:0.40, hi:0.78, ideal:0.60} ],
+};
+function wuRulesOf(ex){
+  if(ex.type === "main") return WU_RULES.main;
+  if(ex.type === "sec" || ex.type === "sec4") return WU_RULES.sec;
   return [];
+}
+/* target'a (her taraf) tam esit, buyukten kucuge sirali plaka dizilimleri.
+   En fazla maxCount plaka; arama kucuk (6 plaka cesidi), sonuc sayisi sinirli. */
+function stackCandidates(target, maxCount){
+  const ps = plateSet(), out = [];
+  const tgt = Math.round(target*100);
+  (function dfs(i, rem, cur){
+    if(out.length >= 400) return;
+    if(rem === 0){ out.push(cur.slice()); return; }
+    if(cur.length >= maxCount) return;
+    for(let k = i; k < ps.length; k++){
+      const p = Math.round(ps[k]*100);
+      if(p > rem) continue;
+      if(p * (maxCount - cur.length) < rem) break;   // kalan yuvalar yetmez (daha kucukler hic yetmez)
+      cur.push(ps[k]); dfs(k, rem - p, cur); cur.pop();
+    }
+  })(0, tgt, []);
+  return out;
+}
+/* Bir dizilimin onekleri arasindan kurallara en uygun isinma duraklarini sec. */
+function pickWarmPrefixes(stack, rules){
+  const total = stack.reduce((a,b)=>a+b,0);
+  if(total <= 0) return {picks:[], dist:0};
+  const fr = [];   // fr[k-1] = ilk k plakanin orani (k = 1..n-1)
+  let acc = 0;
+  for(let k = 1; k < stack.length; k++){ acc += stack[k-1]; fr.push(acc/total); }
+  /* Kurallar artan sirada; her biri bir oncekinden SONRAKI bir onek almali. */
+  let best = {picks:[], dist:0};
+  (function go(ri, minK, picks, dist){
+    if(ri === rules.length){
+      if(picks.length > best.picks.length || (picks.length === best.picks.length && dist < best.dist))
+        best = {picks:picks.slice(), dist};
+      return;
+    }
+    const r = rules[ri];
+    go(ri+1, minK, picks, dist);                       // bu kurali bos gec
+    for(let k = minK; k <= fr.length; k++){
+      const f = fr[k-1];
+      if(f < r.lo - 1e-9 || f > r.hi + 1e-9) continue;
+      picks.push({k, f, rule:ri}); go(ri+1, k+1, picks, dist + Math.abs(f - r.ideal)); picks.pop();
+    }
+  })(0, 1, [], 0);
+  return best;
+}
+/* Isinma + calisma plani. kg = toplam calisma agirligi (kayittaki deger).
+   Donus: { plates:bool, stack:[her taraf, buyukten kucuge], per, steps:[...] }
+   steps: isinmalar sirayla, en sonda calisma; her biri {kg, per, reps, count, work}
+   count = o adimda takili plaka sayisi (stack'in ilk count plakasi). */
+function warmPlan(ex, kg){
+  if(kg == null || ex.type === "bw") return {plates:false, stack:[], per:null, steps:[]};
+  const lt = loadTypeOf(ex.id);
+  const rules = wuRulesOf(ex);
+  const repsFor = (n, i) => ex.type === "main" ? (n === 1 ? 5 : [6,3][i]) : 8;
+
+  if(lt === "off"){
+    /* Pinli makine — plaka yok; yuzdeyle, makinede secilebilir degere oturt */
+    const l = ladderOf(ex), st = stepOf(ex, kg) || 2.5;
+    let ws = rules.map(r => {
+      const raw = kg * r.ideal;
+      return l ? (l.filter(x => x <= raw + 0.001).pop() ?? null) : Math.floor(raw/st + 1e-9)*st;
+    }).filter(w => w != null && w > 0 && w < kg - 0.001);
+    ws = ws.filter((w,i) => i === 0 || w > ws[i-1] + 0.001);
+    const steps = ws.map((w,i) => ({kg:r2(w), per:null, reps:repsFor(ws.length, i), count:0, work:false}));
+    steps.push({kg, per:null, reps:null, count:0, work:true});
+    return {plates:false, stack:[], per:null, steps};
+  }
+
+  const per = perSideKg(ex.id, kg);
+  const greedy = platesFor(per);
+  const toTotal = p => r2(lt === "single" ? p : p*2);
+  let stack = greedy.plates, picks = [];
+  if(rules.length && stack.length){
+    /* Adaylar: en az plakali dizilim ve bir fazlasi. Siralama:
+       1) en az bir isinma bulunabilmeli, 2) daha az plaka, 3) daha cok isinma,
+       4) alisilmis (aç gözlü) dizilim, 5) hedef oranlara yakinlik. */
+    const n0 = greedy.plates.length;
+    const gKey = greedy.plates.join(",");
+    const cands = stackCandidates(greedy.exact, n0 + 1);
+    if(!cands.length) cands.push(greedy.plates.slice());
+    let bestKey = null;
+    cands.forEach(c => {
+      const pk = pickWarmPrefixes(c, rules);
+      const key = [pk.picks.length ? 0 : 1, c.length, -pk.picks.length, c.join(",") === gKey ? 0 : 1, pk.dist];
+      const better = !bestKey || key.some((v,i) => {
+        for(let j = 0; j < i; j++) if(Math.abs(key[j]-bestKey[j]) > 1e-9) return false;
+        return v < bestKey[i] - 1e-9;
+      });
+      if(better){ bestKey = key; stack = c; picks = pk.picks; }
+    });
+  }
+  const steps = picks.map((p,i) => {
+    const ps = r2(stack.slice(0, p.k).reduce((a,b)=>a+b,0));
+    return {kg:toTotal(ps), per:ps, reps:repsFor(picks.length, picks.length === 1 ? (p.rule) : i), count:p.k, work:false};
+  });
+  steps.push({kg, per, reps:null, count:stack.length, work:true});
+  return {plates:true, stack, per, exact:greedy.exact, left:greedy.left, steps};
+}
+/* Geriye uyum: sadece isinma agirliklari (toplam kg) */
+function warmups(ex, kg){
+  const w = kg != null ? kg : S.weights[ex.id];
+  return warmPlan(ex, w).steps.filter(s => !s.work).map(s => s.kg);
 }
 
 /* =========================================================
@@ -1455,88 +1760,181 @@ function lastKgFor(exId){
   return null;
 }
 
-/* Plakalarin gorsel dizilimi — sabit viewBox, boylece her agirlikta ayni olcek */
-function plateBarSVG(list){
-  const H = 78, CY = 40;
+/* Plakalarin gorsel dizilimi — sabit viewBox, boylece her agirlikta ayni olcek.
+   status[i]: 'old' = zaten takili (gri), 'new' = simdi takilacak (amber),
+   'ghost' = sonraki adimlarda takilacak (kesik cizgi). Verilmezse hepsi 'new'. */
+function plateBarSVG(list, status, vbW){
+  const H = 78, CY = 40, VW = vbW || 300;
   const hOf = p => 12 + 48*Math.pow(p/20, .6);
   const wOf = p => 7 + 9*Math.sqrt(p/20);
   let x = 16, parts = "";
-  list.forEach(p=>{
+  list.forEach((p, i)=>{
+    const st = status ? status[i] : "new";
     const h = hOf(p), w = wOf(p);
-    const fill = p >= 5 ? "var(--amber)" : "var(--amber-deep)";
-    parts += `<rect x="${x}" y="${CY-h/2}" width="${w}" height="${h}" rx="2.5" fill="${fill}"/>`;
-    if(w >= 9) parts += `<text x="${x+w/2}" y="${CY}" transform="rotate(-90 ${x+w/2} ${CY})"
+    if(st === "ghost"){
+      parts += `<rect x="${x+0.75}" y="${CY-h/2+0.75}" width="${w-1.5}" height="${h-1.5}" rx="2.5" fill="none"
+        stroke="var(--plate-ghost)" stroke-width="1.5" stroke-dasharray="3 2.5"/>`;
+    } else {
+      const fill = st === "old" ? "var(--plate-old)" : (p >= 5 ? "var(--amber)" : "var(--amber-deep)");
+      parts += `<rect x="${x}" y="${CY-h/2}" width="${w}" height="${h}" rx="2.5" fill="${fill}"/>`;
+    }
+    if(w >= 9 && h >= fmtP(p).length*5.3 + 2){     // yazi plakaya sigmiyorsa (1.25) etiketsiz
+      const tc = st === "ghost" ? "var(--muted)" : st === "old" ? "var(--text)" : "#3A2604";
+      parts += `<text x="${x+w/2}" y="${CY}" transform="rotate(-90 ${x+w/2} ${CY})"
       text-anchor="middle" dominant-baseline="central" font-size="8.5" font-weight="700"
-      fill="#3A2604" font-family="ui-monospace,monospace">${fmtP(p)}</text>`;
+      fill="${tc}" font-family="ui-monospace,monospace">${fmtP(p)}</text>`;
+    }
     x += w + 2;
   });
   const tail = Math.max(x + 26, 120);
-  return `<svg width="100%" height="${H}" viewBox="0 0 300 ${H}"
-    preserveAspectRatio="xMinYMid meet" style="display:block">
+  return `<svg width="100%" viewBox="0 0 ${VW} ${H}"
+    preserveAspectRatio="xMinYMid meet" style="display:block" aria-hidden="true">
     <rect x="0" y="${CY-30}" width="7" height="60" rx="2.5" fill="var(--line-hi)"/>
     <rect x="7" y="${CY-4}" width="${tail-7}" height="8" rx="3" fill="var(--line-hi)"/>
     ${parts}
   </svg>`;
 }
 
-function plateCard(ex, kg){
-  const t = loadTypeOf(ex.id);
+/* Plaka listesini gruplu yaz: [20,20,5] -> ["2×20","5"] */
+function plateGroups(list){
+  const c = plateCounts(list);
+  return Object.keys(c).map(Number).sort((a,b)=>b-a).map(p => c[p] > 1 ? c[p]+"×"+fmtP(p) : fmtP(p));
+}
+
+/* Seans icinde agirlik artirildiysa makinede FIILEN takili olan dizilim:
+   artirmadan onceki plakalar yerinde kalir, aradaki fark DISA eklenir.
+   Fark sadece ekleyerek kurulamiyorsa (nadiren) dizilim bastan kurulur.
+   Donus: {stack, nOld} — stack'in ilk nOld plakasi zaten takili. */
+function bumpedStack(ex, en){
+  if(!Array.isArray(en.loadedStack) || en.kg == null) return null;
+  const per = perSideKg(ex.id, en.kg);
+  const have = r2(en.loadedStack.reduce((a,b)=>a+b,0));
+  const need = r2(per - have);
+  if(need > 0.001){
+    const add = platesFor(need);
+    if(add.left <= 0.01) return {stack: en.loadedStack.concat(add.plates), nOld: en.loadedStack.length};
+  }
+  return {stack: warmPlan(ex, en.kg).stack, nOld: 0};
+}
+/* Calisma adiminda su an makinede olmasi gereken dizilim (her taraf) */
+function workStackOf(ex, en){
+  const b = bumpedStack(ex, en);
+  return b ? b.stack : warmPlan(ex, en.kg).stack;
+}
+
+/* Hareket ekraninda hangi adim gosteriliyor (isinma 1, 2 … calisma).
+   Kullanici bir sekmeye dokunduysa o; dokunmadiysa calisma setlerine
+   baslandiginda calisma, baslanmadiysa ilk isinma. */
+function wuStepOf(en, plan){
+  const last = plan.steps.length - 1;
+  if(en.wuStep != null) return Math.max(0, Math.min(last, en.wuStep));
+  if(en.reps.some(r => r != null)) return last;
+  return 0;
+}
+window.setWuStep = function(i){
+  const en = live && live.entries[detailExId];
+  if(!en) return;
+  en.wuStep = i;
+  save(); render();
+};
+
+/* ISINMA + PLAKA KARTI — tek buyuk bar, adim adim.
+   Takili plakalar gri, bu adimda takilacaklar amber, sonra takilacaklar kesik
+   cizgili. Isinmadan calismaya gecerken sadece plaka EKLENIR (warmPlan). */
+function plateCard(ex, en){
+  const kg = en.kg;
   if(ex.type === "bw" || kg == null) return "";
-  if(NO_PLATES.indexOf(ex.id) !== -1) return "";
-  if(t === "off"){
-    return `<div class="plates" style="padding:8px 13px">
+  const lt = loadTypeOf(ex.id);
+  const hidden = lt === "off" && NO_PLATES.indexOf(ex.id) === -1;   // kullanici plaka hesabini kapatti
+  const plan = warmPlan(ex, kg);
+  const steps = plan.steps;
+  const last = steps.length - 1;
+  const s = wuStepOf(en, plan);
+  const cur = steps[s];
+  const isWork = cur.work;
+
+  /* Pinli makine, isinmasi da yok — kart gereksiz */
+  if(!plan.plates && last === 0){
+    return hidden ? `<div class="plates" style="padding:8px 13px">
       <div class="ph" style="margin:0">
         <span class="lb">${T("PLAKA HESABI KAPALI")}</span>
-        <div class="pmodes">
-          <button onclick="event.stopPropagation();setLoadType('${ex.id}','total')">${T("aç")}</button>
-        </div>
+        <div class="pmodes"><button onclick="event.stopPropagation();setLoadType('${ex.id}','total')">${T("aç")}</button></div>
       </div>
+    </div>` : "";
+  }
+
+  const label = i => steps[i].work ? T("Çalışma") : T("Isınma {n}",{n:i+1});
+  const tabs = last > 0 ? `<div class="wutabs" style="grid-template-columns:repeat(${steps.length},minmax(0,1fr))" role="group" aria-label="${T("Isınma adımları")}">${steps.map((st,i) =>
+    `<button class="wutab ${i===s?'on':''}" aria-pressed="${i===s}" onclick="setWuStep(${i})">
+      <span class="t">${label(i)}</span><span class="v">${fmtKg(st.kg)} kg</span>
+    </button>`).join("")}</div>` : "";
+
+  const repsTxt = isWork ? esc(ex.scheme) : "× " + cur.reps;
+  const sideTxt = plan.plates && lt === "total"
+    ? `<div class="wuside"><span class="k">${T("HER KOLA")}</span><span class="v">${fmtP(cur.per)} kg</span></div>` : "";
+  const head = `<div class="wuhead">
+      <div class="wubig"><span class="kg">${fmtKg(cur.kg)}<i>kg</i></span><span class="rp">${repsTxt}</span></div>
+      ${sideTxt}
     </div>`;
+
+  let bar = "", action = "", legend = "", approx = "", delta = "", bump = "";
+  if(plan.plates){
+    /* Varsayilan: isinma oneklerinden calismaya. Seans icinde artirildiysa
+       calisma adimi, makinede takili olan dizilimin ustune eklemeyi gosterir. */
+    let stack = plan.stack, prevCount = s > 0 ? steps[s-1].count : 0, upto = cur.count;
+    const bs = isWork ? bumpedStack(ex, en) : null;
+    if(bs){ stack = bs.stack; prevCount = bs.nOld; upto = bs.stack.length; }
+    const status = stack.map((p,i) => i < prevCount ? "old" : i < upto ? "new" : "ghost");
+    const fresh = stack.slice(prevCount, upto);
+    bar = `<div class="wubar" role="img" aria-label="${esc(T("Her kola: takılı {a}; şimdi {b}",{
+      a: prevCount ? plateGroups(stack.slice(0, prevCount)).join(" + ") : T("boş"),
+      b: fresh.length ? plateGroups(fresh).join(" + ") : "—"}))}">${plateBarSVG(stack, status, 220)}</div>`;
+    if(fresh.length){
+      const verb = prevCount ? T("EKLE") : T("TAK");
+      const chips = plateGroups(fresh).map(g => `<span class="wuchip">${prevCount ? "+ " : ""}${g}</span>`).join("");
+      action = `<div class="wuact"><span class="verb">${verb}</span>${chips}<span class="cnt">${T("her kola")}</span></div>`;
+    }
+    if(last > 0) legend = `<div class="wuleg">
+        <span><i class="sw old"></i>${T("Takılı")}</span>
+        <span><i class="sw new"></i>${T("Şimdi tak")}</span>
+        <span><i class="sw ghost"></i>${T("Sonra")}</span>
+      </div>`;
+    if(isWork && plan.left > 0.01){
+      approx = `<div class="approx">${T("Tam tutmuyor — bu plakalarla her tarafa {a} kg olur ({b} kg eksik). Kayıt {c} kg olarak kalır.",{a:fmtP(plan.exact),b:fmtP(plan.left),c:fmtKg(kg)})}</div>`;
+    }
+    /* Isinmasi olmayan hareket: gecen seferle farki yine goster */
+    if(last === 0){
+      const lk = lastKgFor(ex.id);
+      if(lk != null && Math.abs(lk - kg) > 0.001){
+        const ref = perSideKg(ex.id, lk), per = perSideKg(ex.id, kg);
+        const d = plateDiff(ref, per);
+        const parts = [];
+        if(d.add.length) parts.push(T("ekle")+" "+d.add.join(" + "));
+        if(d.rem.length) parts.push(T("çıkar")+" "+d.rem.join(" + "));
+        if(parts.length) delta = `<div class="delta ${per>ref?'up':'dn'}">${per>ref?'▲':'▼'} ${T("{ref}, her tarafa {parts}",{ref:T("Geçen sefere göre"),parts:parts.join(" · ")})}</div>`;
+      }
+    }
+    /* Seans icinde agirlik artirildiysa bilgi satiri (ne eklenecegi barda) */
+    if(isWork && en.bumpFrom != null && Math.abs(en.bumpFrom - kg) > 0.001){
+      bump = `<div class="delta up">▲ ${T("Artırıldı: {a} → {b} kg",{a:fmtKg(en.bumpFrom),b:fmtKg(kg)})}</div>`;
+    }
+  } else if(isWork && en.bumpFrom != null && Math.abs(en.bumpFrom - kg) > 0.001){
+    bump = `<div class="delta up">▲ ${T("Artırıldı: {a} → {b} kg",{a:fmtKg(en.bumpFrom),b:fmtKg(kg)})}</div>`;
   }
-  const per = perSideKg(ex.id, kg);
-  const r = platesFor(per);
 
-  const chips = r.plates.length
-    ? `<span class="cnt">${plateListText(per)} · ${T("{n} plaka",{n:r.plates.length})}</span>`
-    : `<span class="none">${T("plakasız")}</span>`;
+  const next = !isWork ? `<button class="wunext" onclick="setWuStep(${s+1})">${
+      steps[s+1].work ? T("Isınma {n} tamam — çalışmaya geç",{n:s+1}) : T("Isınma {n} tamam — sonraki",{n:s+1})} <span class="chev">›</span></button>` : "";
 
-  const approx = r.left > 0.01
-    ? `<div class="approx">${T("Tam tutmuyor — bu plakalarla her tarafa {a} kg olur ({b} kg eksik). Kayıt {c} kg olarak kalır.",{a:fmtP(r.exact),b:fmtP(r.left),c:fmtKg(kg)})}</div>`
-    : "";
-
-  /* Referans: ısınmanın son seti, yoksa geçen antrenmanın ağırlığı */
-  const wu = warmups(ex);
-  let ref = wu.length ? perSideKg(ex.id, wu[wu.length-1]) : null;
-  let refLbl = T("Isınmadan");
-  if(ref == null){
-    const lk = lastKgFor(ex.id);
-    if(lk != null && lk !== kg){ ref = perSideKg(ex.id, lk); refLbl = T("Geçen sefere göre"); }
-  }
-  let delta = "";
-  if(ref != null && Math.abs(ref-per) > 0.01){
-    const d = plateDiff(ref, per);
-    const parts = [];
-    if(d.add.length) parts.push(T("ekle")+" "+d.add.join(" + "));
-    if(d.rem.length) parts.push(T("çıkar")+" "+d.rem.join(" + "));
-    if(parts.length) delta = `<div class="delta ${per>ref?'up':'dn'}">${per>ref?'▲':'▼'} ${T("{ref}, her tarafa {parts}",{ref:refLbl,parts:parts.join(" · ")})}</div>`;
-  }
-
-  const total = t === "total" ? kg : per*2;
-
-  return `<div class="plates">
-    <div class="pstats">
-      <div class="ps"><span class="k">${T("TOPLAM")}</span><span class="v">${fmtP(total)}<i>kg</i></span></div>
-      <div class="ps hot"><span class="k">${T("HER KOLA")}</span><span class="v">${fmtP(per)}<i>kg</i></span></div>
-      <button class="phide" onclick="event.stopPropagation();setLoadType('${ex.id}','off')">${T("gizle")}</button>
-    </div>
-    ${plateBarSVG(r.plates)}
-    <div class="chips">${chips}</div>
-    ${approx}${delta}
-    <div class="pfoot">
-      <label><input type="checkbox" ${t==='single'?'checked':''}
+  const foot = plan.plates ? `<div class="pfoot">
+      <label><input type="checkbox" ${lt==='single'?'checked':''}
         onclick="event.stopPropagation();setLoadType('${ex.id}',this.checked?'single':'total')">
         ${T("Tek yükleme noktası var (plakalar ikiye bölünmesin)")}</label>
-    </div>
+      <button class="phide" onclick="event.stopPropagation();setLoadType('${ex.id}','off')">${T("gizle")}</button>
+    </div>` : hidden ? `<div class="pfoot"><label>${T("PLAKA HESABI KAPALI")}</label>
+      <button class="phide" onclick="event.stopPropagation();setLoadType('${ex.id}','total')">${T("aç")}</button></div>` : "";
+
+  return `<div class="plates wucard">
+    ${tabs}${head}${bar}${action}${legend}${approx}${delta}${bump}${next}${foot}
   </div>`;
 }
 
@@ -1955,7 +2353,6 @@ let padTarget = null;   // {exId, setIdx, mode: 'reps'|'rpe'}
 function renderDetail(){
   const ex = findEx(detailExId);
   const en = live.entries[detailExId];
-  const wu = warmups(ex);
   const nSets = ex.sets;
 
   const openIdx = en.reps.findIndex(r => r == null);
@@ -1963,17 +2360,6 @@ function renderDetail(){
   if(!padTarget || padTarget.exId !== detailExId){
     padTarget = { exId: detailExId, setIdx: activeSet, mode: en.reps[activeSet]!=null ? 'rpe' : 'reps' };
   }
-
-  const warmRows = wu.length ? wu.map((w,i) => {
-    const rep = ex.type==="main" ? [8,5,3][i] : [10,5][i];
-    return `<div class="setrow filled">
-      <div class="c1">${i+1}</div>
-      <div class="c2"><span class="kgv">${fmtKg(w)}</span><span class="kgu">kg</span><span class="x">×</span></div>
-      <div class="c3"><span class="repcell">${rep}</span></div>
-      <div class="c4" style="color:var(--faint)">–</div>
-      <div class="c5"><div class="tick">${iconSVG('check')}</div></div>
-    </div>`;
-  }).join("") : "";
 
   const workRows = en.reps.map((r,i) => {
     const isTarget = padTarget && padTarget.setIdx === i;
@@ -2012,10 +2398,7 @@ function renderDetail(){
       <div class="art">${DRAW[ex.id] ? exerciseSVG(ex.id) : iconSVG('dumbbell')}</div>
     </div>
 
-    ${wu.length ? `<div class="tbl-label">${T("Isınma Setleri")}</div>
-    <div class="settbl">${warmRows}</div>
-    ${loadTypeOf(ex.id)!=="off" ? `<div class="wuplates">${T("Isınma, her tarafa:")} ${
-      wu.map(w=>fmtP(perSideKg(ex.id,w))+" → "+plateListText(perSideKg(ex.id,w))).join("  ·  ")}</div>` : ''}` : ''}
+    ${plateCard(ex, en)}
 
     <div class="tbl-label">${T("Çalışma Setleri")}</div>
     <div class="settbl">
@@ -2035,9 +2418,9 @@ function renderDetail(){
       ladderOf(ex)
         ? T("Pim listesi: {l} — −/+ listede gezer, kiloya dokunarak başka bir değer yazabilirsin",{l:ladderOf(ex).map(fmtKg).join(' · ')})
         : T("Kiloya dokunarak makinedeki gerçek değeri elle yazabilirsin") + (loadTypeOf(ex.id)==='off' ? ' ' + T("(Ayarlar → Pim listesi ile −/+ makinene uyar)") : '')
-    }</div>
-    ${plateCard(ex, en.kg)}` : '<div class="spacer"></div>'}
+    }</div>` : '<div class="spacer"></div>'}
 
+    ${bumpBanner(ex, en)}
     ${padTarget.mode === 'reps' ? renderNumpad(ex, en) : renderRpePanel(ex, en)}
 
     <button class="btn ${done?'':'ghost'}" onclick="backToSession()">
@@ -2069,6 +2452,7 @@ window.adjustKg = function(dir){
     const st = isCoarse(ex, en.kg) ? stepOf(ex, en.kg) : 2.5;
     en.kg = Math.max(0, r2(en.kg + dir*st));
   }
+  if(en.loadedStack && bumpedStack(ex, en).nOld === 0) delete en.loadedStack;
   save();
   render();
 };
@@ -2081,12 +2465,55 @@ window.editKg = function(){
   const n = pf(raw);
   if(!(n > 0) || n > 1000){ alert(T("Geçerli bir sayı yaz (ör. 46 veya 45.36).")); return; }
   en.kg = r2(n);
+  if(en.loadedStack && bumpedStack(ex, en).nOld === 0) delete en.loadedStack;
   const l = S.ladders && S.ladders[ex.id];
   if(l && l.length && l.indexOf(en.kg) === -1){
     if(confirm(T("{kg} kg pim listesinde yok. Listeye eklensin mi?",{kg:en.kg}))) addRung(ex.id, en.kg, true);
   }
   save();
   render();
+};
+
+/* "KOLAY GELDI" ONERISI — ilk set RPE <= 6 ile bitti. Kabul edilirse bu set
+   isinma sayilir (silinir), agirlik artar ve setlere bastan baslanir.
+   Tek bir kg alani oldugu icin farkli agirlikli setleri karistirmiyoruz. */
+function bumpBanner(ex, en){
+  const o = en.bumpOffer;
+  if(!o || en.kg == null) return "";
+  const pct = Math.round((o.to/en.kg - 1)*100);
+  return `<div class="bumpbox" role="status">
+    <div class="bt">${T("Kolay geldi!")}</div>
+    <div class="bs">${T("İlk set RPE {r} ile bitti. Ağırlığı artıralım mı? <b>{a} → {b} kg</b> (+%{p}). Bu set ısınma sayılır, setlere {b} kg ile baştan başlarsın.",{r:en.rpe[0],a:fmtKg(en.kg),b:fmtKg(o.to),p:pct})}</div>
+    <div class="bb">
+      <button class="yes" onclick="acceptBump()">${T("Artır → {b} kg",{b:fmtKg(o.to)})}</button>
+      <button class="no" onclick="declineBump()">${T("Böyle devam")}</button>
+    </div>
+  </div>`;
+}
+window.acceptBump = function(){
+  const ex = findEx(detailExId);
+  const en = live && live.entries[detailExId];
+  if(!ex || !en || !en.bumpOffer) return;
+  const to = en.bumpOffer.to;
+  if(loadTypeOf(ex.id) !== "off") en.loadedStack = workStackOf(ex, en);   // artirmadan once takili plakalar
+  if(en.bumpFrom == null) en.bumpFrom = en.kg;
+  en.kg = to;
+  en.bumps = (en.bumps||0) + 1;
+  en.reps = new Array(ex.sets).fill(null);
+  en.rpe  = new Array(ex.sets).fill(null);
+  en.rest = [];
+  delete en.bumpOffer;
+  en.wuStep = 99;                              // kart dogrudan calisma adimini gostersin
+  padTarget = { exId: detailExId, setIdx: 0, mode: 'reps' };
+  native("haptic", {style:"medium"});
+  save(); render();
+};
+window.declineBump = function(){
+  const en = live && live.entries[detailExId];
+  if(!en) return;
+  en.noBump = true;
+  delete en.bumpOffer;
+  save(); render();
 };
 
 function renderNumpad(ex, en){
@@ -2133,6 +2560,8 @@ window.enterRep = function(v){
   const wasEmpty = en.reps[padTarget.setIdx] == null;
   en.reps[padTarget.setIdx] = v;
   if(wasEmpty){
+    delete en.wuStep;                         // calisma setine baslandi — kart calisma adimina gecsin
+    if(padTarget.setIdx > 0) delete en.bumpOffer;   // oneriye cevap vermeden devam etti
     /* Setler arasi GERCEK sureyi pasif olarak not al. rest[i] = i. setten
        onceki bekleme. Duzeltmelerde olcum yapilmaz, sayac da baslamaz. */
     const now = Date.now();
@@ -2147,6 +2576,7 @@ window.enterRep = function(v){
   save();
   if(wasEmpty){
     /* yeni set girisi — mola baslat ve RPE'ye gec */
+    native("haptic", {style:"light"});
     startRest(REST[ex.type] || 90, ex.n);
     padTarget.mode = 'rpe';
   }
@@ -2157,6 +2587,7 @@ window.clearRep = function(){
   const en = live.entries[detailExId];
   en.reps[padTarget.setIdx] = null;
   en.rpe[padTarget.setIdx] = null;
+  if(padTarget.setIdx === 0) delete en.bumpOffer;
   save();
   padTarget.mode = 'reps';
   render();
@@ -2173,6 +2604,13 @@ window.enterRpe = function(v){
   const en = live.entries[detailExId];
   const ex = findEx(detailExId);
   en.rpe[padTarget.setIdx] = v;
+  if(padTarget.setIdx === 0){
+    if(canOfferBump(ex, en)){
+      const to = bumpTarget(ex, en.kg);
+      if(to != null && to > en.kg + 0.001) en.bumpOffer = {to};
+      else delete en.bumpOffer;
+    } else delete en.bumpOffer;
+  }
   save();
   // advance to next open set
   const nextIdx = en.reps.findIndex(r => r == null);
@@ -2210,11 +2648,12 @@ window.finishSession = function(){
     const en = live.entries[ex.id];
     rec.entries[ex.id] = { kg:en.kg, reps:en.reps.slice(), rpe:en.rpe.slice() };
     if(Array.isArray(en.rest) && en.rest.some(v=>v!=null)) rec.entries[ex.id].rest = en.rest.slice();
+    if(en.bumpFrom != null && en.kg != null && Math.abs(en.bumpFrom - en.kg) > 0.001) rec.entries[ex.id].bumpedFrom = en.bumpFrom;
     if(ex.type === "bw") return;
     if(en.reps.every(r=>r==null)) return;
     /* Ilerleme, PLANLANAN degil GERCEKTEN kaldirilan kiloya gore hesaplanir */
     const lifted = en.kg != null ? en.kg : S.weights[ex.id];
-    const next = progressDecision(ex, en.reps, en.rpe, lifted).weight;
+    const next = progressDecision(ex, en.reps, en.rpe, lifted, {entry:null}).weight;
     const rpeVals = en.rpe.filter(v=>v!=null);
     const avgRpe = rpeVals.length ? Math.round(rpeVals.reduce((a,b)=>a+b,0)/rpeVals.length*10)/10 : null;
     if(next != null){
@@ -2229,12 +2668,139 @@ window.finishSession = function(){
 
   const totalVol = sessionVolume(rec);
   const totalSets = sessionSets(rec);
-  doneSummary = { workoutName: wo.name, durationMin, durationSec, totalVol, totalSets, changes };
+  doneSummary = { workoutName: wo.name, durationMin, durationSec, totalVol, totalSets, changes, rec };
+  muscleSel = {scope:null, key:null};
   live = null;
   stopRest();
   view = "done";
   render();
 };
+
+/* =========================================================
+   KAS HARITASI — antrenman sonu + gecmis
+   Sert set: RPE 7+ = 1, RPE 6 = 0.5, altı = 0. RPE girilmemis
+   (eski kayitlar) ama tekrar varsa 1 sayilir. Yardimci kaslar
+   payi kadar alir (ornegin shoulder press -> triceps 0.5).
+   ========================================================= */
+const BM_SIL="M100 46 L88 47 Q88 60 66 67 Q48 73 44 95 Q40 128 41 158 Q36 188 38 212 Q40 230 47 232 Q53 220 55 200 Q59 182 61 164 Q63 182 62 196 Q54 230 57 268 Q59 298 62 318 Q57 356 63 386 Q63 406 71 410 L90 410 Q90 396 84 388 Q90 350 87 318 Q93 296 96 262 L100 252 Z";
+const BM_FRONT=[["N","M88 46 L100 46 L100 64 L86 64 Q88 56 88 46 Z"],["N","M89 47 Q93 57 99 65 L95 67 Q89 57 87 49 Z"],["upperBack","M86 58 Q76 64 66 69 L84 68 Z",["M85 61 Q76 65 69 68"]],["sideDelt","M56 71 Q45 77 43 95 Q43 103 46 109 Q46 92 53 81 Z",["M51 77 Q46 88 45 102"]],["frontDelt","M66 69 Q53 72 49 86 Q47 98 50 107 Q59 96 69 87 Q76 79 80 72 Z",["M66 73 Q57 82 53 98","M72 74 Q62 84 56 96","M60 72 Q53 80 51 94"]],["chest","M66 84 Q61 96 63 109 Q77 115 91 117 Q99 112 99 110 L99 82 Q80 84 66 84 Z",["M98 88 Q82 88 68 90","M98 96 Q82 96 66 98","M98 104 Q82 104 66 104","M96 110 Q82 110 70 108"]],["chest","M80 71 Q70 76 66 84 Q80 85 99 82 L99 73 Q90 68 80 71 Z",["M98 76 Q86 76 74 78","M98 80 Q84 80 70 82"]],["N","M63 111 L73 115 L71 120 L61 117 Z"],["N","M61 120 L71 123 L70 128 L61 126 Z"],["N","M61 129 L70 131 L69 136 L62 135 Z"],["biceps","M50 109 Q44 122 44 139 Q46 151 52 153 Q58 145 60 130 Q60 116 56 108 Z",["M49 116 Q47 132 49 148","M54 113 Q54 130 54 148","M58 118 Q58 130 56 142"]],["T","M47 149 Q49 154 53 156 L56 152 Q52 152 49 147 Z"],["forearms","M44 156 Q38 172 39 190 Q41 204 44 212 L52 212 Q56 196 57 176 Q58 162 54 156 Z",["M50 162 Q50 186 49 208","M54 166 Q53 186 51 206"]],["forearms","M44 156 Q38 170 39 186 Q44 178 50 160 Z",["M43 162 Q40 172 40 182"]],["T","M42 208 L53 208 L53 213 L42 213 Z"],["N","M45 214 Q40 222 43 230 Q47 234 51 230 Q53 222 51 214 Z"],["abs","M87 118 h11 v14 h-11 Z"],["abs","M87 134 h11 v14 h-11 Z"],["abs","M87 150 h11 v14 h-11 Z"],["abs","M87 166 L98 166 L98 194 Q89 186 87 166 Z"],["abs","M63 114 Q60 134 64 152 Q70 168 84 178 L84 119 Q74 117 63 114 Z",["M66 124 Q74 132 82 134","M65 138 Q73 146 82 148","M67 152 Q74 160 82 163"]],["T","M98.6 112 L101.4 112 L101.4 196 L98.6 196 Z"],["N","M66 170 Q76 186 99 199 L99 207 Q80 205 68 193 Z"],["quads","M66 192 Q56 222 58 258 Q61 284 71 296 Q81 300 89 292 Q95 262 95 232 Q93 210 86 202 Q75 198 66 192 Z"],["quads","M66 192 Q56 222 58 258 Q61 284 71 296 Q72 270 72 240 Q70 210 66 192 Z",["M63 214 Q61 244 64 280","M68 210 Q67 244 69 282"]],["quads","M71 197 Q77 230 77 262 Q77 284 80 296 Q87 282 88 254 Q88 222 83 201 Z",["M78 206 Q81 240 80 284","M83 210 Q85 240 84 276"]],["quads","M85 256 Q93 268 91 290 Q85 300 80 296 Q85 280 85 256 Z",["M87 266 Q88 280 84 292"]],["N","M68 197 Q86 232 93 290 L89 292 Q81 234 66 201 Z"],["N","M87 203 Q97 215 99 232 L99 252 Q93 242 91 228 Z"],["T","M59 214 Q56 252 61 292 L64.5 292 Q60 252 62.5 214 Z"],["N","M70 300 Q68 308 72 314 Q80 316 86 310 Q88 302 84 298 Z"],["T","M75 309 h7 v9 h-7 Z"],["calves","M64 316 Q59 340 63 366 Q67 382 73 385 Q77 360 76 332 Q74 320 70 314 Z",["M67 324 Q65 344 68 370","M71 322 Q72 346 72 374"]],["N","M76 316 Q86 330 84 360 Q82 378 80 388 L74 386 Q78 360 76 332 Z",["M80 324 Q82 350 79 380"]],["T","M68 386 L84 386 L84 390 L68 390 Z"],["N","M68 390 Q65 402 71 408 L89 408 Q89 398 82 390 Z"]];
+const BM_BACK=[["N","M88 46 L100 46 L100 60 L88 60 Z"],["upperBack","M100 50 Q90 58 72 66 Q62 70 58 76 Q76 80 88 92 Q96 110 100 130 Z",["M99 56 Q86 64 68 70","M99 70 Q88 76 72 78","M99 86 Q92 88 84 86","M99 100 Q95 96 90 94","M99 116 Q97 108 94 104"]],["sideDelt","M56 71 Q45 77 43 95 Q43 103 46 109 Q46 92 53 81 Z",["M51 77 Q46 88 45 102"]],["rearDelt","M58 75 Q49 80 47 95 Q48 103 51 107 Q60 93 72 84 Z",["M60 80 Q53 88 50 100","M66 82 Q58 90 53 102"]],["upperBack","M72 84 Q62 92 60 104 Q72 109 86 104 Q88 95 84 89 Z",["M64 98 Q74 94 84 94","M64 103 Q74 101 84 100"]],["lats","M60 106 Q59 130 66 150 Q76 168 92 176 L97 168 Q95 140 88 107 Q74 110 60 106 Z",["M63 114 Q72 140 90 166","M70 110 Q78 134 93 158","M78 109 Q85 128 94 146","M62 128 Q68 146 82 166"]],["lowerBack","M91 132 Q88 156 92 177 L99 181 L99 130 Z",["M95 136 Q94 156 96 176"]],["T","M90 150 Q99 168 99 186 L92 179 Q88 164 90 150 Z"],["T","M99.3 48 L100.7 48 L100.7 186 L99.3 186 Z"],["triceps","M50 109 Q44 122 44 139 Q46 151 52 153 Q58 145 60 130 Q60 116 56 108 Z",["M53 114 Q53 128 52 140","M57 118 Q57 130 55 140"]],["triceps","M50 109 Q44 122 44 139 Q48 132 52 118 Z",["M47 118 Q45 128 46 136"]],["T","M47 139 Q50 150 53 153 Q58 146 59 136 Q53 141 47 139 Z"],["forearms","M44 156 Q38 172 39 190 Q41 204 44 212 L52 212 Q56 196 57 176 Q58 162 54 156 Z",["M48 162 Q47 186 47 208","M53 166 Q53 186 51 206"]],["T","M42 208 L53 208 L53 213 L42 213 Z"],["N","M45 214 Q40 222 43 230 Q47 234 51 230 Q53 222 51 214 Z"],["glutes","M64 172 Q62 178 66 182 Q80 178 92 179 L88 172 Z",["M68 176 Q78 175 88 176"]],["glutes","M66 183 Q59 197 64 214 Q74 228 90 226 Q99 222 99 206 L99 187 Q84 180 66 183 Z",["M69 190 Q82 196 97 196","M66 200 Q80 208 96 210","M68 212 Q80 220 94 220"]],["hams","M64 224 Q58 250 62 280 Q66 296 74 300 Q80 280 82 258 Q82 236 80 228 Z",["M66 234 Q64 258 68 288","M73 232 Q74 260 74 292","M78 236 Q79 256 77 280"]],["hams","M82 228 Q86 250 86 274 Q86 292 90 298 Q96 276 96 250 Q94 232 90 226 Z",["M88 236 Q90 260 90 290","M92 236 Q94 256 93 278"]],["T","M59 214 Q57 250 61 290 L64 290 Q60 250 62 214 Z"],["N","M70 302 Q68 308 72 313 Q80 315 88 310 Q90 304 86 300 Z"],["calves","M62 314 Q56 334 60 352 Q66 366 74 368 Q78 350 78 330 Q76 316 72 310 Z",["M65 322 Q62 338 66 360","M70 318 Q71 340 72 364"]],["calves","M78 312 Q88 326 88 346 Q86 362 80 370 Q78 350 78 330 Z",["M82 320 Q85 340 82 364"]],["calves","M61 352 Q63 370 72 376 L74 368 Q65 364 61 352 Z"],["calves","M80 370 Q87 364 88 350 Q90 366 84 376 Z"],["T","M73 368 Q76 380 75 391 L82 391 Q81 380 81 370 Z"],["N","M68 390 Q65 402 71 408 L89 408 Q89 398 82 390 Z"]];
+
+const MUSCLE_KEYS = ["chest","frontDelt","sideDelt","rearDelt","upperBack","lats","lowerBack","biceps","triceps","forearms","abs","glutes","quads","hams","calves"];
+const MUSCLE_NAMES = { chest:"Göğüs", frontDelt:"Ön omuz", sideDelt:"Yan omuz", rearDelt:"Arka omuz", upperBack:"Üst sırt",
+  lats:"Kanat (lat)", lowerBack:"Bel", biceps:"Biceps", triceps:"Triceps", forearms:"Ön kol", abs:"Karın", glutes:"Kalça",
+  quads:"Ön bacak", hams:"Arka bacak", calves:"Baldır" };
+/* hareket -> {kas: pay}. 1 = ana hedef. Arsivdeki hareketler de var (eski kayitlar icin). */
+const EX_MUSCLES = {
+  a1:{chest:1, frontDelt:.5, triceps:.5}, a2:{hams:1}, a3:{lats:1, biceps:.5, upperBack:.5, rearDelt:.3},
+  a4:{quads:1}, a5:{sideDelt:1}, a6:{abs:1},
+  b1:{quads:1, glutes:.5}, b2u:{chest:1, frontDelt:.5, triceps:.5}, b2:{chest:1, frontDelt:.5, triceps:.5},
+  b3:{upperBack:1, lats:.6, rearDelt:.5, biceps:.5}, b4:{rearDelt:1, upperBack:.5}, b5:{biceps:1, forearms:.3}, b6:{abs:1},
+  c1:{frontDelt:1, sideDelt:.5, triceps:.5}, c2u:{glutes:1, hams:.3}, c2:{quads:1, glutes:.5},
+  c3:{upperBack:1, lats:.6, rearDelt:.5, biceps:.5}, c4:{chest:1, frontDelt:.3}, c5:{triceps:1}, c6:{abs:1}, c7:{calves:1}
+};
+const MUSCLE_TIERS = [[5,"#d93636","Çok yüksek","5+"],[4,"#f07a2a","Yüksek","4–5"],[2,"#e8c547","Orta","2–4"],[0.01,"#7fd99f","Hafif","<2"],[0,"#3b3e44","Yok",""]];
+function muscleColor(v){
+  for(const t of MUSCLE_TIERS){ if(t[0] > 0 ? v >= t[0] : v === 0) return t[1]; }
+  return "#3b3e44";
+}
+function hardSets(e){
+  if(!e || !Array.isArray(e.reps)) return 0;
+  let n = 0;
+  e.reps.forEach((r, i) => {
+    if(r == null || r <= 0) return;
+    const rpe = Array.isArray(e.rpe) ? e.rpe[i] : null;
+    if(rpe == null) n += 1;
+    else if(rpe >= 7) n += 1;
+    else if(rpe >= 6) n += 0.5;
+  });
+  return n;
+}
+function muscleLoad(s){
+  const tot = {}, contrib = {};
+  MUSCLE_KEYS.forEach(k => { tot[k] = 0; contrib[k] = []; });
+  if(!s || !s.entries) return {tot, contrib};
+  Object.keys(s.entries).forEach(id => {
+    const m = EX_MUSCLES[id]; if(!m) return;
+    const h = hardSets(s.entries[id]); if(!h) return;
+    const ex = findExAny(id);
+    Object.keys(m).forEach(k => {
+      const v = h * m[k];
+      tot[k] += v;
+      contrib[k].push({id, n: ex ? ex.n : id, share: m[k], v});
+    });
+  });
+  MUSCLE_KEYS.forEach(k => { tot[k] = Math.round(tot[k]*10)/10; contrib[k].sort((a,b)=>b.v-a.v); });
+  return {tot, contrib};
+}
+let muscleSel = {scope: null, key: null};
+window.muscleTap = function(scope, key){
+  muscleSel = (muscleSel.scope === scope && muscleSel.key === key) ? {scope:null, key:null} : {scope, key};
+  render();
+};
+let bmSeq = 0;
+function bodyFigureSVG(items, label, colors, sel, scope){
+  const gid = "bmg" + (++bmSeq);
+  const half = items.map(it => {
+    const k = it[0], d = it[1], fib = it[2] || [];
+    if(k === "T") return `<path d="${d}" fill="#cfd2d7" fill-opacity="0.62" pointer-events="none"/>`;
+    let out;
+    if(k === "N") out = `<path d="${d}" fill="#3b3e44"/>`;
+    else {
+      const on = sel === k;
+      out = `<path class="bmm" d="${d}" fill="${colors[k]}" stroke="${on?'#fff':'#060708'}" stroke-width="${on?2.4:1.2}" onclick="event.stopPropagation();muscleTap('${scope}','${k}')"/>`;
+    }
+    out += `<path d="${d}" fill="url(#${gid})" stroke="none" pointer-events="none"/>`;
+    fib.forEach(l => { out += `<path d="${l}" fill="none" stroke="#000" stroke-opacity="0.28" stroke-width="0.7" stroke-linecap="round" pointer-events="none"/>`; });
+    return out;
+  }).join("");
+  return `<svg class="bmfig" viewBox="0 0 200 420" role="img" aria-label="${esc(label)}">
+    <defs><radialGradient id="${gid}" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></radialGradient></defs>
+    <path d="${BM_SIL}" fill="#202226"/><path d="${BM_SIL}" fill="#202226" transform="matrix(-1 0 0 1 200 0)"/>
+    <ellipse cx="100" cy="27" rx="16" ry="20" fill="#45484f" stroke="#060708" stroke-width="1.3"/>
+    <g stroke="#060708" stroke-width="1.2" stroke-linejoin="round">${half}</g>
+    <g stroke="#060708" stroke-width="1.2" stroke-linejoin="round" transform="matrix(-1 0 0 1 200 0)">${half}</g>
+  </svg>`;
+}
+/* full = antrenman sonu (liste + aciklama dahil); degilse gecmis karti icin kisa hali */
+function muscleBlockHtml(s, scope, full){
+  const {tot, contrib} = muscleLoad(s);
+  const colors = {}; MUSCLE_KEYS.forEach(k => colors[k] = muscleColor(tot[k]));
+  const sel = muscleSel.scope === scope ? muscleSel.key : null;
+  const fmt = v => (Math.round(v*10)/10).toLocaleString(LOCALE[LANG]);
+  const legend = MUSCLE_TIERS.map(t => `<span class="bmleg"><i style="background:${t[1]}"></i>${T(t[2])}${t[3]?' · '+t[3]:''}</span>`).join("");
+  let panel;
+  if(sel){
+    const list = contrib[sel];
+    panel = `<div class="bmpanel">
+      <div class="bmph"><i style="background:${colors[sel]}"></i><b>${T(MUSCLE_NAMES[sel])}</b><span>${T("{n} sert set",{n:fmt(tot[sel])})}</span>
+        <button aria-label="${T("Kapat")}" onclick="event.stopPropagation();muscleTap('${scope}','${sel}')">×</button></div>
+      ${list.length ? list.map(c => `<div class="bmpr"><span>${esc(c.n)}</span><span>${c.share >= 1 ? T("ana hedef") : T("yardımcı ×{s}",{s:fmt(c.share)})} · <b>+${fmt(c.v)}</b></span></div>`).join("")
+        : `<div class="bmpe">${T("Bu antrenmanda çalışmadı.")}</div>`}
+    </div>`;
+  } else {
+    panel = `<div class="bmpanel bmhint">${T("Kasa dokun, hangi hareketlerin çalıştırdığını gör.")}</div>`;
+  }
+  let listHtml = "";
+  if(full){
+    const worked = MUSCLE_KEYS.filter(k => tot[k] > 0).sort((a,b)=>tot[b]-tot[a]);
+    const idle = MUSCLE_KEYS.filter(k => tot[k] === 0).map(k => T(MUSCLE_NAMES[k]));
+    listHtml = `<div class="tbl-label">${T("Kaslara göre sert set")}</div>
+      <div class="perfblock">${worked.map(k => `<div class="bmrow" onclick="muscleTap('${scope}','${k}')"><span>${T(MUSCLE_NAMES[k])}</span>
+        <span class="bmbar"><i style="width:${Math.min(100, Math.round(tot[k]/6*100))}%;background:${colors[k]}"></i></span><b>${fmt(tot[k])}</b></div>`).join("")}
+        ${idle.length ? `<div class="bmidle"><b>${T("Çalışmayanlar:")}</b> ${idle.join(", ")}</div>` : ""}</div>
+      <p class="bmnote">${T("RPE 7 ve üstü set tam sayılır, RPE 6 yarım, altı sayılmaz. Yardımcı kaslar pay alır (örneğin shoulder press → triceps ½).")}</p>`;
+  }
+  return `<div class="bmwrap" onclick="event.stopPropagation()">
+      <div class="bmhead"><span>${T("Çalışan Kaslar")}</span><small>${T("sert set · kasa dokun")}</small></div>
+      <div class="bmfigs">
+        <figure>${bodyFigureSVG(BM_FRONT, T("Ön"), colors, sel, scope)}<figcaption>${T("Ön")}</figcaption></figure>
+        <figure>${bodyFigureSVG(BM_BACK, T("Arka"), colors, sel, scope)}<figcaption>${T("Arka")}</figcaption></figure>
+      </div>
+      <div class="bmlegs">${legend}</div>
+      ${panel}
+    </div>${listHtml}`;
+}
 
 function renderDone(){
   const d = doneSummary;
@@ -2262,6 +2828,7 @@ function renderDone(){
         <div class="donestat"><div class="k">${T("Toplam Hacim")}</div><div class="v">${Math.round(d.totalVol).toLocaleString(LOCALE[LANG])}<small> kg</small></div></div>
       </div>
     </div>
+    ${d.rec ? muscleBlockHtml(d.rec, "done", true) : ""}
     ${perfRows ? `<div class="tbl-label">${T("Performans Özeti")}</div>
     <div class="perfblock">${perfRows}</div>` : ''}
     <button class="btn" onclick="doneSummary=null; go('home')">${T("ANA SAYFAYA DÖN")}</button>
@@ -2312,7 +2879,7 @@ function prevEntry(exId, beforeIdx){
    progress() ile ayni kurallari geriye donuk okur, yeni veri saklamaz. */
 function decisionNote(ex, e, noNext){
   if(ex.type === "bw" || e.kg == null) return "";
-  const d = progressDecision(ex, e.reps, e.rpe, e.kg);
+  const d = progressDecision(ex, e.reps, e.rpe, e.kg, {entry:e});
   const rpeTxt = d.avgRpe != null ? " " + T("(Ort. RPE {v})",{v:d.avgRpe}) : "";
   /* Sonucu acikca yaz: bu performansin ardindan agirlik ne oldu.
      Boylece notun hangi antrenmana ait oldugu tartismasiz olur.
@@ -2332,6 +2899,10 @@ function decisionNote(ex, e, noNext){
       out = T("Hedefi tutturdun ama zorlanma yüksekti{rpe} {to} (sabit tutuldu)",{rpe:rpeTxt,to}); break;
     case "double_low_rpe":
       out = T("Hedefi rahat tutturdun{rpe} {to} (çift artış)",{rpe:rpeTxt,to}); break;
+    case "easy_jump":
+      out = d.streak > 1
+        ? T("Setler yine kolay geldi{rpe} — üst üste {n}. kolay seans {to} (+%{p} hızlandırılmış artış)",{rpe:rpeTxt,n:d.streak,to,p:Math.round((d.weight/e.kg - 1)*100)})
+        : T("Setler kolay geldi{rpe} {to} (+%{p} hızlandırılmış artış)",{rpe:rpeTxt,to,p:Math.round((d.weight/e.kg - 1)*100)}); break;
     case "normal":
       out = T("Hedefi ({t}+ tekrar) tutturdun{rpe} {to}",{t:ex.target,rpe:rpeTxt,to}); break;
     case "hold_weak_sets":
@@ -2423,12 +2994,14 @@ function changeLine(ex, s, idx){
   }
 
   if(e.kg == null) return "";
-  const d = progressDecision(ex, e.reps, e.rpe, e.kg);
+  const d = progressDecision(ex, e.reps, e.rpe, e.kg, {entry:e});
   const next = d && d.weight != null ? d.weight : null;
   const past = p && p.kg != null ? p.kg : null;
   /* Not artik "sonraki: X kg" tekrar etmiyor — zincir zaten soyluyor. */
   const noteClean = decisionNote(ex, e, true);
-  const noteHtml = noteClean ? `<div class="hnote">${noteClean}</div>` : "";
+  const bumpTxt = e.bumpedFrom != null ? T("Seans içinde {a} → {b} kg artırıldı",{a:fmtKg(e.bumpedFrom),b:fmtKg(e.kg)}) : "";
+  const noteHtml = (bumpTxt ? `<div class="hnote" style="color:var(--green)">▲ ${bumpTxt}</div>` : "")
+                 + (noteClean ? `<div class="hnote">${noteClean}</div>` : "");
   return chainHtml(past, e.kg, next, "kg", fmtKg) + restLine(ex, e) + noteHtml;
 }
 
@@ -2496,7 +3069,7 @@ function renderHistoryScreen(){
           ${avgRpe!=null?`<div class="hrpe">${T("Ort. RPE")} ${avgRpe}</div>`:''}
         </div>
       </div>
-      ${expanded ? detailRows : ''}
+      ${expanded ? muscleBlockHtml(s, "h"+realIdx, false) + detailRows : ''}
     </div>`;
   }).join("");
   const n = histSel ? histSel.size : 0;
@@ -2511,7 +3084,7 @@ function renderHistoryScreen(){
     ${bar}
   `;
 }
-window.toggleHist = function(i){ historyOpen = historyOpen===i ? null : i; render(); };
+window.toggleHist = function(i){ historyOpen = historyOpen===i ? null : i; muscleSel = {scope:null, key:null}; render(); };
 
 /* ---- Gecmis antrenmanlari secip silme (galeri gibi) ---- */
 let histSel = null;   // null = normal mod, Set = secim modu (gercek session index'leri)
@@ -2555,7 +3128,7 @@ function deleteSessions(idxSet){
     for(let i = lastIdx; i >= 0; i--){ if(entryUsable(S.sessions[i].entries[id])){ latest = i; break; } }
     if(latest < 0 || !del.has(latest)) return;          // son kayit duruyor — agirlik zaten ona gore
     const e = S.sessions[latest].entries[id];
-    const produced = progressDecision(ex, e.reps, e.rpe, e.kg).weight;
+    const produced = progressDecision(ex, e.reps, e.rpe, e.kg, {entry:e}).weight;
     if(produced == null || S.weights[id] == null || Math.abs(S.weights[id] - produced) > 0.001) return;
     let prev = null, firstDel = e;
     for(let j = latest - 1; j >= 0; j--){
@@ -2564,7 +3137,7 @@ function deleteSessions(idxSet){
       if(del.has(j)){ firstDel = pe; continue; }
       prev = pe; break;
     }
-    const target = prev ? progressDecision(ex, prev.reps, prev.rpe, prev.kg).weight : firstDel.kg;
+    const target = prev ? progressDecision(ex, prev.reps, prev.rpe, prev.kg, {entry:prev}).weight : firstDel.kg;
     if(target != null && target > 0) S.weights[id] = target;
   });
 
@@ -2675,7 +3248,7 @@ function classifyExercise(ex){
     const streak = pts.slice(pts.length-flatCount);
     const rpeVals = streak.map(p=>p.avgRpe).filter(v=>v!=null);
     const note = decisionNote(ex, last.entry);
-    const lastDecision = progressDecision(ex, last.entry.reps, last.entry.rpe, last.kg);
+    const lastDecision = progressDecision(ex, last.entry.reps, last.entry.rpe, last.kg, {entry:last.entry});
     /* "Takildi" etiketi, ham gecmis sayisina degil, GUNCEL kuralin bu
        performansi degerlendirince agirligi degistirip degistirmedigine
        bakar — cozulmus bir durumu yanlislikla alarm olarak gostermesin. */
@@ -3226,6 +3799,14 @@ function renderSettings(){
   $app.innerHTML = `
     <div class="hero"><div class="name">${T("Ayarlar")}</div></div>
     ${warn}
+    ${NATIVE ? `<div class="card">
+      <div class="row"><div class="lbl">iOS durumu</div>
+        <div style="display:flex;gap:6px">
+          <button class="btn sm ghost" style="width:auto;padding:9px 12px" onclick="testRest()">20 sn test</button>
+          <button class="btn sm ghost" style="width:auto;padding:9px 12px" onclick="runNativeDiag()">Kontrol et</button></div></div>
+      ${(nativeDiag||[]).map(r=>`<div class="row" style="align-items:flex-start;gap:12px"><div class="lbl" style="flex:none">${esc(r[0])}</div>
+        <div style="font-family:var(--fn);font-size:12px;text-align:right;word-break:break-word;color:${/HATA|YOK|KAPALI|REDDED/.test(r[1])?'var(--red)':'var(--muted)'}">${esc(r[1])}</div></div>`).join("")}
+    </div>` : ""}
     <div class="card">
       <div class="row"><div class="lbl">${T("Ad")}</div>
         <div><input type="text" value="${esc(S.name||'')}" onchange="S.name=this.value; save()" placeholder="—" style="width:140px;text-align:left"></div></div>
@@ -3239,7 +3820,7 @@ function renderSettings(){
       <div class="row" style="gap:10px"><div class="lbl">${T("Dil")}</div>
         <div style="display:flex;gap:6px">${langButtons()}</div></div>
     </div>
-    <p class="note">${T("Mola zili: süre bitince ses çalar. Açıkken mola boyunca çok kısık bir ses çalar — bu olmadan iPhone sayfayı dondurur ve zil hiç çalmaz. Podcast veya müziğini duraklatabilir, telefon sessiz moddayken de duyulmaz. Sayaç, zil kapalıyken de doğru çalışır.")}</p>
+    <p class="note">${T("Mola zili: süre bitince kısa bir ses çalar. Spotify'ı veya podcast'ini durdurmaz, müziğinle karışarak çalar. Uygulama ekrandayken çalışır; ekran kilitliyken zil çalmaz, sayaç yine doğru sayar. Telefon sessiz moddayken duyulmaz.")}</p>
     <p class="note">${T("Pinli makineler (Seated Cable Row, Reverse Pec Deck, Ab Crunch, Biceps, Triceps…): her satırın altındaki \"Pim listesi\" bağlantısından makinedeki gerçek kiloları tek tek ekle (ör. 34, 40, 46, 52). Liste girilince −/+ ve otomatik artış/azalış sadece bu değerler arasında gezer. Antrenman sırasında kiloya dokunarak da istediğin değeri elle yazabilirsin.")}</p>
     <p class="note">${T("Ağırlık: bir sonraki antrenmanda kullanacağın kilo. Artış: hedefi tutturduğunda eklenecek kilo. Kademe alanı sadece pinli makinelerde (Biceps, Triceps) görünür — o makinede gerçekten seçilebilen en küçük adım. Kademe, ağırlığın %10'undan büyükse hareket kaba kademe moduna geçer: ağırlık her antrenman artmaz, önce tekrarlar tavana çıkar, sonra tek seferde bir kademe atlanır. Plakalı makineler bu moda hiç girmez.")}</p>
     ${blocks}
@@ -3265,14 +3846,15 @@ function renderSettings(){
       <button class="btn sm" style="margin-top:8px" onclick="doPasteImport()">${T("Yapıştırılanı Yükle")}</button>
     </div>
     <button class="btn danger sm" onclick="resetAll()">${T("Her Şeyi Sıfırla")}</button>
-    <p class="note">${T("Veriler sadece bu telefonda saklanır, hiçbir yere gönderilmez. Safari geçmişini temizlerken \"Web Sitesi Verileri\"ni silersen kayıtlar da gider — arada bir dışa aktarıp yedek alman iyi olur.")}</p>
+    <p class="note">${NATIVE ? T("Veriler sadece bu telefonda saklanır, hiçbir yere gönderilmez. Her kayıt ayrıca Dosyalar uygulamasında \"iPhone'umda › Antrenman\" klasörüne yedeklenir (son 14 günün kopyalarıyla).") : T("Veriler sadece bu telefonda saklanır, hiçbir yere gönderilmez. Safari geçmişini temizlerken \"Web Sitesi Verileri\"ni silersen kayıtlar da gider — arada bir dışa aktarıp yedek alman iyi olur.")}</p>
   `;
 }
 window.toggleBell = function(){
   S.restBell = !S.restBell;
   save();
   /* Acildiysa dokunma anindayiz — sesi simdi ac ki daha sonra izin sorunu olmasin. */
-  if(S.restBell){ keepAliveOn(); if(restTimer) nowPlayingOn(); setTimeout(()=>{ if(!restTimer) keepAliveOff(); }, 400); }
+  if(NATIVE){ if(restEnd) native("restStart", restPayload()); }
+  else if(S.restBell) bellUnlock();
   else { keepAliveOff(); nowPlayingOff(); }
   render();
 };
@@ -3321,6 +3903,7 @@ window.setBw = function(v){ const n=pf(v); if(n>0){S.bodyweight=n; save();} };
 window.cycleNext = function(){ S.nextIdx=(S.nextIdx+1)%3; save(); render(); };
 window.exportData = function(){
   const txt = JSON.stringify(S,null,2);
+  if(NATIVE){ native("share", {name:"antrenman-yedek-"+todayISO()+".json", text:txt}); return; }
   const blob = new Blob([txt],{type:"application/json"});
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
@@ -3425,28 +4008,92 @@ let restTimer = null, restEnd = 0, restTotal = 0, restLabel = "";
 const mmss = s => `${Math.floor(s/60)}:${String(Math.max(0,s)%60).padStart(2,'0')}`;
 function restLeftSec(){ return restEnd ? Math.max(0, Math.ceil((restEnd - Date.now())/1000)) : 0; }
 
+/* ---- NATIVE (iOS uygulamasi) ----
+   Uygulamanin icinde calisirken mola sayaci native tarafa da bildirilir:
+   kilit ekrani + Dynamic Island'da canli sayac (Live Activity) ve mola
+   bitince bildirim (telefon kilitliyken Apple Watch'a duser). Bu modda
+   sessiz ses hilesine gerek yok — muzik hic kesilmez. */
+function restPayload(){
+  const wo = live ? programOf(live.w) : null;
+  return {
+    start: restEnd - restTotal*1000, end: restEnd,
+    exercise: restLabel, workout: wo ? wo.name : "", sound: !!S.restBell,
+    t: { rest:T("Dinlenme"), done:T("Mola bitti"), add:"+30 "+T("sn"), end:T("Bitir"),
+         body: restLabel ? T("Sıradaki set: {n}",{n:restLabel}) : T("Sıradaki set seni bekliyor") }
+  };
+}
+/* Native taraftan gelenler: kilit ekranindaki +30 sn / Bitir, uygulama geri acilinca esitleme */
+let nativeDiag = null;
+
+/* Hazirlik karti (Kestirmeler + saglik.txt) 1.6.0'da kaldirildi. Eski S.readiness kayitlari yedekte korunur. */
+window.runNativeDiag = function(){ nativeDiag = [["…","kontrol ediliyor"]]; render(); native("diag"); };
+window.testRest = function(){ startRest(20, "Test"); setTimeout(()=>native("diag"), 1500); };
+window.__fromNative = function(m){
+  try{
+    if(m && m.type === "diag"){ nativeDiag = (m.rows || []).concat([["JS hataları", jsErrors.length ? jsErrors.slice(-5).join(" | ") : "yok"]]); if(view === "settings") render(); return; }
+    if(!m || m.type !== "restSync") return;
+    const end = +m.end || 0;
+    if(end > Date.now() + 300){
+      if(restEnd) restTotal += Math.round((end - restEnd)/1000);
+      else restTotal = Math.max(1, Math.round((end - Date.now())/1000));
+      restEnd = end;
+      runRestLoop();
+    } else if(restEnd){
+      endRestLocal(false);
+    }
+  }catch(e){}
+};
+
 function startRest(sec, label){
-  stopRest();
+  stopRestCore(true);
   restEnd = Date.now() + sec*1000;
   restTotal = sec; restLabel = label || "";
-  if(S.restBell){ keepAliveOn(); nowPlayingOn(); }
+  if(NATIVE) native("restStart", restPayload());
+  else if(S.restBell) bellUnlock();      // muzigi BOLMEZ: sessiz dongu yok, sadece ses motoru hazirlanir
+  runRestLoop();
+}
+/* Pil: iOS uygulamasinda arka plandayken sayfa sayaci calismasin —
+   kilit ekrani/ada sayacini sistem kendisi sayiyor, bitis bildirimi native. */
+document.addEventListener("visibilitychange", ()=>{
+  if(!NATIVE) return;
+  if(document.hidden){ if(restTimer){ clearInterval(restTimer); restTimer = null; } }
+  else if(restEnd){ if(restLeftSec() > 0) runRestLoop(); else endRestLocal(false); }
+});
+function runRestLoop(){
+  if(restTimer) clearInterval(restTimer);
   restTimer = setInterval(()=>{
-    if(restLeftSec() <= 0){ const t=restTimer; restTimer=null; clearInterval(t); restEnd=0; restTotal=0; renderRest(); keepAliveOff(); nowPlayingOff(); buzz(); return; }
+    if(restLeftSec() <= 0){ endRestLocal(true); return; }
     renderRest();
   }, 250);
   renderRest();
 }
-function stopRest(){
+/* natural = sure doldu (zil/bildirim), false = iptal */
+function endRestLocal(natural){
   if(restTimer){ clearInterval(restTimer); restTimer=null; }
-  restEnd = 0; restTotal = 0; keepAliveOff(); nowPlayingOff(); renderRest();
+  restEnd = 0; restTotal = 0;
+  if(NATIVE){ if(natural) native("restDone"); }
+  else { keepAliveOff(); nowPlayingOff(); if(natural) buzz(); }
+  renderRest();
 }
+/* silent = native'e haber verme (yeni mola hemen baslayacak ya da haber zaten native'den geldi) */
+function stopRestCore(silent){
+  const was = !!restEnd;
+  endRestLocal(false);
+  if(NATIVE && was && !silent) native("restStop");
+}
+function stopRest(){ stopRestCore(false); }
 window.stopRest = stopRest;
-window.addRest = function(s){ if(restEnd){ restEnd += s*1000; restTotal += s; npLast = -1; renderRest(); } };
+window.addRest = function(s){
+  if(!restEnd) return;
+  restEnd += s*1000; restTotal += s; npLast = -1;
+  native("restAdd", {end: restEnd});
+  renderRest();
+};
 function renderRest(){
   const left = restLeftSec();
   document.body.classList.toggle("resting", !!(restTimer && left>0));
   if(!restTimer || left<=0){ $rest.innerHTML=""; return; }
-  nowPlayingTick(left);
+  /* Web: kilit ekrani "su an calan" bilgisi yok — Spotify'in kontrollerini ele gecirmesin */
   $rest.innerHTML = `<div class="restpill">
     <div class="dot"></div>
     <div class="t">${mmss(left)}</div>
@@ -3556,12 +4203,31 @@ function nowPlayingOff(){
   }catch(e){}
 }
 
+/* MUZIGI BOLME — iOS Safari 16.4+: "ambient" oturum, Spotify/podcast ile
+   KARISIR, onu duraklatmaz. (Eskiden mola boyunca sessiz bir ses dongusu
+   caliyorduk; iOS bunu "medya" sayip muzigi durduruyordu. Artik yok.)
+   Bedeli: ekran kilitliyken sayfa donar, zil uygulama acikken calar. */
+function ambientAudio(){
+  try{ if(navigator.audioSession && navigator.audioSession.type !== "ambient") navigator.audioSession.type = "ambient"; }catch(e){}
+}
+/* Dokunma aninda ses motorunu ac ve hemen beklet — zil vakti izin sorunu olmasin */
+function bellUnlock(){
+  try{
+    ambientAudio();
+    const C = window.AudioContext || window.webkitAudioContext; if(!C) return;
+    if(!actx) actx = new C();
+    if(actx.state === "suspended") actx.resume().then(()=>{ if(!restEnd || restLeftSec() > 2) actx.suspend().catch(()=>{}); }).catch(()=>{});
+    else if(restLeftSec() > 2) actx.suspend().catch(()=>{});
+  }catch(e){}
+}
 function buzz(){
   if(!S.restBell) return;
   try{
+    ambientAudio();
     const C = window.AudioContext || window.webkitAudioContext; if(!C) return;
     if(!actx) actx = new C();
     if(actx.state === "suspended") actx.resume().catch(()=>{});
+    setTimeout(()=>{ try{ if(actx && !restEnd) actx.suspend().catch(()=>{}); }catch(e){} }, 1500);
     const beep = (at, hz)=>{
       const o = actx.createOscillator(), g = actx.createGain();
       o.connect(g); g.connect(actx.destination); o.frequency.value = hz; o.type = "sine";
@@ -3788,6 +4454,84 @@ function runMigrations(){
    ========================================================= */
 /* ---- CEVIRI SOZLUGU (anahtar = Turkce kaynak metin) ---- */
 Object.assign(I18N.en, {
+"Göğüs": "Chest",
+"Ön omuz": "Front delts",
+"Yan omuz": "Side delts",
+"Arka omuz": "Rear delts",
+"Üst sırt": "Upper back",
+"Kanat (lat)": "Lats",
+"Bel": "Lower back",
+"Biceps": "Biceps",
+"Triceps": "Triceps",
+"Ön kol": "Forearms",
+"Karın": "Abs",
+"Kalça": "Glutes",
+"Ön bacak": "Quads",
+"Arka bacak": "Hamstrings",
+"Baldır": "Calves",
+"Çok yüksek": "Very high",
+"Yüksek": "High",
+"Orta": "Medium",
+"Hafif": "Light",
+"Yok": "None",
+"{n} sert set": "{n} hard sets",
+"Kapat": "Close",
+"ana hedef": "main target",
+"yardımcı ×{s}": "helper ×{s}",
+"Bu antrenmanda çalışmadı.": "Not worked in this session.",
+"Kasa dokun, hangi hareketlerin çalıştırdığını gör.": "Tap a muscle to see which exercises worked it.",
+"Kaslara göre sert set": "Hard sets per muscle",
+"Çalışmayanlar:": "Not trained:",
+"RPE 7 ve üstü set tam sayılır, RPE 6 yarım, altı sayılmaz. Yardımcı kaslar pay alır (örneğin shoulder press → triceps ½).": "A set counts fully at RPE 7 or higher, half at RPE 6, not at all below. Helper muscles get a share (e.g. shoulder press → triceps ½).",
+"Çalışan Kaslar": "Muscles worked",
+"sert set · kasa dokun": "hard sets · tap a muscle",
+"Ön": "Front",
+"Arka": "Back",
+"Çalışma": "Working",
+"Isınma {n}": "Warm-up {n}",
+"Isınma adımları": "Warm-up steps",
+"Her kola: takılı {a}; şimdi {b}": "Each side: loaded {a}; now {b}",
+"EKLE": "ADD",
+"TAK": "LOAD",
+"her kola": "each side",
+"Takılı": "Loaded",
+"Şimdi tak": "Load now",
+"Sonra": "Later",
+"Artırıldı: {a} → {b} kg": "Increased: {a} → {b} kg",
+"her tarafa": "each side",
+"Isınma {n} tamam — çalışmaya geç": "Warm-up {n} done — go to working sets",
+"Isınma {n} tamam — sonraki": "Warm-up {n} done — next",
+"Setler yine kolay geldi{rpe} — üst üste {n}. kolay seans {to} (+%{p} hızlandırılmış artış)": "Sets felt easy again{rpe} — easy session #{n} in a row {to} (+{p}% accelerated increase)",
+"Setler kolay geldi{rpe} {to} (+%{p} hızlandırılmış artış)": "Sets felt easy{rpe} {to} (+{p}% accelerated increase)",
+"Kolay geldi!": "That was easy!",
+"İlk set RPE {r} ile bitti. Ağırlığı artıralım mı? <b>{a} → {b} kg</b> (+%{p}). Bu set ısınma sayılır, setlere {b} kg ile baştan başlarsın.": "First set finished at RPE {r}. Increase the weight? <b>{a} → {b} kg</b> (+{p}%). This set counts as a warm-up; you restart your sets at {b} kg.",
+"Artır → {b} kg": "Increase → {b} kg",
+"Böyle devam": "Keep as is",
+"Seans içinde {a} → {b} kg artırıldı": "Raised {a} → {b} kg during the session",
+"\"Antrenman Saglik\" kestirmesinden henüz veri gelmedi. Dokun: kestirmeyi çalıştır.": "No data from the \"Antrenman Saglik\" shortcut yet. Tap to run it.",
+"Kestirmeden veri geldi ama içinde değer bulunamadı. Dokun: tekrar çalıştır.": "The shortcut sent data but no values were found. Tap to run it again.",
+"Sağlık kestirmesi henüz dosya yazmamış (Dosyalar › Antrenman › saglik.txt). Dokun: yeniden dene.": "The health shortcut hasn't written its file yet (Files › Antrenman › saglik.txt). Tap to retry.",
+"saglik.txt okundu ama içinde değer bulunamadı. Dokun: yeniden dene.": "saglik.txt was read but no values were found. Tap to retry.",
+"Eski veri — kestirme bugün çalışmamış": "Old data — the shortcut didn't run today",
+"Karşılaştırma için birkaç günlük veri birikmesi gerekiyor.": "A few days of data are needed for comparison.",
+"Apple Health okunuyor…": "Reading Apple Health…",
+"Health verisi yok. İzin için: Ayarlar › Sağlık › Veri Erişimi › Antrenman. Dokun: yeniden dene.": "No Health data. To allow it: Settings › Health › Data Access › Antrenman. Tap to retry.",
+"Bu gece için henüz veri yok.": "No data for last night yet.",
+"Solunum hızın normalden yüksek — hastalık başlangıcı olabilir, hafif tut.": "Your breathing rate is above normal — you may be getting sick, keep it light.",
+"Toparlanmışsın — normal antrenman.": "You're recovered — train as normal.",
+"Normal antrenman, ama RPE'ni dinle.": "Train as normal, but listen to your RPE.",
+"Toparlanma düşük — ağırlık artışını zorlama.": "Recovery is low — don't force weight increases.",
+"eksik veri": "partial data",
+"Uyku": "Sleep",
+"sa": "h",
+"Dinlenik nabız": "Resting HR",
+"Solunum": "Breathing",
+"Apple Watch verilerinden hesaplandı · / = son {n} gün ortancası": "Calculated from Apple Watch data · / = median of the last {n} days",
+"Veriler sadece bu telefonda saklanır, hiçbir yere gönderilmez. Her kayıt ayrıca Dosyalar uygulamasında \"iPhone'umda › Antrenman\" klasörüne yedeklenir (son 14 günün kopyalarıyla).": "Your data stays on this phone and is never sent anywhere. Every save is also backed up in the Files app under \"On My iPhone › Antrenman\" (with copies from the last 14 days).",
+"Mola bitti": "Rest over",
+"Bitir": "End",
+"Sıradaki set: {n}": "Next set: {n}",
+"Sıradaki set seni bekliyor": "Your next set is waiting",
 "{n} antrenman seçildi": "{n} selected",
 "Silmek istediklerini seç": "Select workouts to delete",
 "Sil": "Delete",
@@ -4005,7 +4749,7 @@ Object.assign(I18N.en, {
 "Açık": "On",
 "Kapalı": "Off",
 "Dil": "Language",
-"Mola zili: süre bitince ses çalar. Açıkken mola boyunca çok kısık bir ses çalar — bu olmadan iPhone sayfayı dondurur ve zil hiç çalmaz. Podcast veya müziğini duraklatabilir, telefon sessiz moddayken de duyulmaz. Sayaç, zil kapalıyken de doğru çalışır.": "Rest bell: a sound plays when the time is up. While on, a very quiet sound plays during the rest — without it the iPhone freezes the page and the bell never rings. It may pause your podcast or music, and it isn't heard when the phone is on silent. The timer works correctly even when the bell is off.",
+"Mola zili: süre bitince kısa bir ses çalar. Spotify'ı veya podcast'ini durdurmaz, müziğinle karışarak çalar. Uygulama ekrandayken çalışır; ekran kilitliyken zil çalmaz, sayaç yine doğru sayar. Telefon sessiz moddayken duyulmaz.": "Rest bell: a short sound plays when the time is up. It doesn't pause Spotify or your podcast — it plays mixed with your music. It works while the app is on screen; with the screen locked the bell won't ring, but the timer still counts correctly. It isn't heard when the phone is on silent.",
 "Pinli makineler (Seated Cable Row, Reverse Pec Deck, Ab Crunch, Biceps, Triceps…): her satırın altındaki \"Pim listesi\" bağlantısından makinedeki gerçek kiloları tek tek ekle (ör. 34, 40, 46, 52). Liste girilince −/+ ve otomatik artış/azalış sadece bu değerler arasında gezer. Antrenman sırasında kiloya dokunarak da istediğin değeri elle yazabilirsin.": "Pin-loaded machines (Seated Cable Row, Reverse Pec Deck, Ab Crunch, Biceps, Triceps…): use the \"Pin list\" link under each row to add the real weights on the machine one by one (e.g. 34, 40, 46, 52). Once a list is set, −/+ and the automatic increases/decreases only move between these values. During a workout you can also tap the weight to type any value by hand.",
 "Ağırlık: bir sonraki antrenmanda kullanacağın kilo. Artış: hedefi tutturduğunda eklenecek kilo. Kademe alanı sadece pinli makinelerde (Biceps, Triceps) görünür — o makinede gerçekten seçilebilen en küçük adım. Kademe, ağırlığın %10'undan büyükse hareket kaba kademe moduna geçer: ağırlık her antrenman artmaz, önce tekrarlar tavana çıkar, sonra tek seferde bir kademe atlanır. Plakalı makineler bu moda hiç girmez.": "Weight: the weight you'll use in the next workout. Increase: the amount added when you hit the target. The step field only shows for pin-loaded machines (Biceps, Triceps) — the smallest step you can actually select on that machine. If the step is more than 10% of the weight, the exercise switches to coarse-step mode: the weight doesn't go up every workout; reps climb to the top first, then the weight jumps one step at once. Plate-loaded machines never use this mode.",
 "Plakalar": "Plates",
@@ -4040,6 +4784,84 @@ Object.assign(I18N.en, {
 "Yarım kalmış bir {name} antrenmanın var{ago}.\n\nKaldığın yerden devam etmek ister misin?\n\nTamam = devam et\nİptal = bu antrenmanı sil": "You have an unfinished {name} workout{ago}.\n\nDo you want to continue where you left off?\n\nOK = continue\nCancel = delete this workout"
 });
 Object.assign(I18N.fi, {
+"Göğüs": "Rinta",
+"Ön omuz": "Etuolkapää",
+"Yan omuz": "Sivuolkapää",
+"Arka omuz": "Takaolkapää",
+"Üst sırt": "Yläselkä",
+"Kanat (lat)": "Leveä selkälihas",
+"Bel": "Alaselkä",
+"Biceps": "Hauis",
+"Triceps": "Ojentaja",
+"Ön kol": "Kyynärvarsi",
+"Karın": "Vatsa",
+"Kalça": "Pakarat",
+"Ön bacak": "Etureisi",
+"Arka bacak": "Takareisi",
+"Baldır": "Pohkeet",
+"Çok yüksek": "Erittäin korkea",
+"Yüksek": "Korkea",
+"Orta": "Keskitaso",
+"Hafif": "Kevyt",
+"Yok": "Ei",
+"{n} sert set": "{n} kovaa sarjaa",
+"Kapat": "Sulje",
+"ana hedef": "päätavoite",
+"yardımcı ×{s}": "avustava ×{s}",
+"Bu antrenmanda çalışmadı.": "Ei kuormitettu tässä treenissä.",
+"Kasa dokun, hangi hareketlerin çalıştırdığını gör.": "Napauta lihasta nähdäksesi, mitkä liikkeet kuormittivat sitä.",
+"Kaslara göre sert set": "Kovat sarjat lihaksittain",
+"Çalışmayanlar:": "Ei harjoiteltu:",
+"RPE 7 ve üstü set tam sayılır, RPE 6 yarım, altı sayılmaz. Yardımcı kaslar pay alır (örneğin shoulder press → triceps ½).": "Sarja lasketaan kokonaan RPE 7:stä ylöspäin, puoliksi RPE 6:lla, alempana ei lainkaan. Avustavat lihakset saavat osuuden (esim. pystypunnerrus → ojentaja ½).",
+"Çalışan Kaslar": "Työskennelleet lihakset",
+"sert set · kasa dokun": "kovat sarjat · napauta lihasta",
+"Ön": "Edestä",
+"Arka": "Takaa",
+"Çalışma": "Työsarjat",
+"Isınma {n}": "Lämmittely {n}",
+"Isınma adımları": "Lämmittelyvaiheet",
+"Her kola: takılı {a}; şimdi {b}": "Puolta: paikallaan {a}; nyt {b}",
+"EKLE": "LISÄÄ",
+"TAK": "LAITA",
+"her kola": "per puoli",
+"Takılı": "Paikallaan",
+"Şimdi tak": "Laita nyt",
+"Sonra": "Myöhemmin",
+"Artırıldı: {a} → {b} kg": "Nostettu: {a} → {b} kg",
+"her tarafa": "per puoli",
+"Isınma {n} tamam — çalışmaya geç": "Lämmittely {n} valmis — työsarjoihin",
+"Isınma {n} tamam — sonraki": "Lämmittely {n} valmis — seuraava",
+"Setler yine kolay geldi{rpe} — üst üste {n}. kolay seans {to} (+%{p} hızlandırılmış artış)": "Sarjat tuntuivat taas kevyiltä{rpe} — {n}. kevyt treeni peräkkäin {to} (+{p} % nopeutettu nousu)",
+"Setler kolay geldi{rpe} {to} (+%{p} hızlandırılmış artış)": "Sarjat tuntuivat kevyiltä{rpe} {to} (+{p} % nopeutettu nousu)",
+"Kolay geldi!": "Liian kevyt!",
+"İlk set RPE {r} ile bitti. Ağırlığı artıralım mı? <b>{a} → {b} kg</b> (+%{p}). Bu set ısınma sayılır, setlere {b} kg ile baştan başlarsın.": "Ensimmäinen sarja päättyi RPE {r}. Nostetaanko painoa? <b>{a} → {b} kg</b> (+{p} %). Tämä sarja lasketaan lämmittelyksi; aloitat sarjat alusta {b} kg:lla.",
+"Artır → {b} kg": "Nosta → {b} kg",
+"Böyle devam": "Jatka näin",
+"Seans içinde {a} → {b} kg artırıldı": "Nostettu treenin aikana {a} → {b} kg",
+"\"Antrenman Saglik\" kestirmesinden henüz veri gelmedi. Dokun: kestirmeyi çalıştır.": "\"Antrenman Saglik\" -pikakomennosta ei ole vielä tullut tietoja. Napauta ajaaksesi sen.",
+"Kestirmeden veri geldi ama içinde değer bulunamadı. Dokun: tekrar çalıştır.": "Pikakomento lähetti tietoja, mutta arvoja ei löytynyt. Napauta ajaaksesi uudelleen.",
+"Sağlık kestirmesi henüz dosya yazmamış (Dosyalar › Antrenman › saglik.txt). Dokun: yeniden dene.": "Terveyspikakomento ei ole vielä kirjoittanut tiedostoaan (Tiedostot › Antrenman › saglik.txt). Napauta yrittääksesi uudelleen.",
+"saglik.txt okundu ama içinde değer bulunamadı. Dokun: yeniden dene.": "saglik.txt luettiin, mutta arvoja ei löytynyt. Napauta yrittääksesi uudelleen.",
+"Eski veri — kestirme bugün çalışmamış": "Vanhaa tietoa — pikakomento ei ajettu tänään",
+"Karşılaştırma için birkaç günlük veri birikmesi gerekiyor.": "Vertailuun tarvitaan muutaman päivän tiedot.",
+"Apple Health okunuyor…": "Luetaan Apple Healthia…",
+"Health verisi yok. İzin için: Ayarlar › Sağlık › Veri Erişimi › Antrenman. Dokun: yeniden dene.": "Ei Health-tietoja. Salli: Asetukset › Terveys › Tietojen käyttö › Antrenman. Napauta yrittääksesi uudelleen.",
+"Bu gece için henüz veri yok.": "Viime yöltä ei vielä ole tietoja.",
+"Solunum hızın normalden yüksek — hastalık başlangıcı olabilir, hafif tut.": "Hengitystiheytesi on tavallista korkeampi — voit olla sairastumassa, treenaa kevyesti.",
+"Toparlanmışsın — normal antrenman.": "Olet palautunut — treenaa normaalisti.",
+"Normal antrenman, ama RPE'ni dinle.": "Treenaa normaalisti, mutta kuuntele RPE:täsi.",
+"Toparlanma düşük — ağırlık artışını zorlama.": "Palautuminen on heikkoa — älä pakota painojen nostoa.",
+"eksik veri": "osittaiset tiedot",
+"Uyku": "Uni",
+"sa": "h",
+"Dinlenik nabız": "Leposyke",
+"Solunum": "Hengitys",
+"Apple Watch verilerinden hesaplandı · / = son {n} gün ortancası": "Laskettu Apple Watchin tiedoista · / = viimeisten {n} päivän mediaani",
+"Veriler sadece bu telefonda saklanır, hiçbir yere gönderilmez. Her kayıt ayrıca Dosyalar uygulamasında \"iPhone'umda › Antrenman\" klasörüne yedeklenir (son 14 günün kopyalarıyla).": "Tiedot tallennetaan vain tähän puhelimeen eikä niitä lähetetä minnekään. Jokainen tallennus varmuuskopioidaan lisäksi Tiedostot-appiin kohtaan \"Omassa iPhonessa › Antrenman\" (viimeisen 14 päivän kopioineen).",
+"Mola bitti": "Lepo ohi",
+"Bitir": "Lopeta",
+"Sıradaki set: {n}": "Seuraava sarja: {n}",
+"Sıradaki set seni bekliyor": "Seuraava sarja odottaa",
 "{n} antrenman seçildi": "{n} valittu",
 "Silmek istediklerini seç": "Valitse poistettavat treenit",
 "Sil": "Poista",
@@ -4257,7 +5079,7 @@ Object.assign(I18N.fi, {
 "Açık": "Päällä",
 "Kapalı": "Pois",
 "Dil": "Kieli",
-"Mola zili: süre bitince ses çalar. Açıkken mola boyunca çok kısık bir ses çalar — bu olmadan iPhone sayfayı dondurur ve zil hiç çalmaz. Podcast veya müziğini duraklatabilir, telefon sessiz moddayken de duyulmaz. Sayaç, zil kapalıyken de doğru çalışır.": "Tauon kello: ääni soi, kun aika loppuu. Päällä ollessaan hyvin hiljainen ääni soi tauon ajan — ilman sitä iPhone jäädyttää sivun eikä kello soi lainkaan. Se voi keskeyttää podcastin tai musiikin, eikä sitä kuule puhelimen ollessa äänettömällä. Ajastin toimii oikein myös kellon ollessa pois päältä.",
+"Mola zili: süre bitince kısa bir ses çalar. Spotify'ı veya podcast'ini durdurmaz, müziğinle karışarak çalar. Uygulama ekrandayken çalışır; ekran kilitliyken zil çalmaz, sayaç yine doğru sayar. Telefon sessiz moddayken duyulmaz.": "Tauon kello: lyhyt ääni soi, kun aika loppuu. Se ei keskeytä Spotifyta tai podcastia — se soi musiikin päälle. Toimii, kun sovellus on näytöllä; näytön ollessa lukittuna kello ei soi, mutta ajastin laskee silti oikein. Sitä ei kuule puhelimen ollessa äänettömällä.",
 "Pinli makineler (Seated Cable Row, Reverse Pec Deck, Ab Crunch, Biceps, Triceps…): her satırın altındaki \"Pim listesi\" bağlantısından makinedeki gerçek kiloları tek tek ekle (ör. 34, 40, 46, 52). Liste girilince −/+ ve otomatik artış/azalış sadece bu değerler arasında gezer. Antrenman sırasında kiloya dokunarak da istediğin değeri elle yazabilirsin.": "Pinnikuormitteiset laitteet (Seated Cable Row, Reverse Pec Deck, Ab Crunch, Biceps, Triceps…): lisää laitteen todelliset painot yksitellen kunkin rivin alla olevasta \"Pinnilista\"-linkistä (esim. 34, 40, 46, 52). Kun lista on asetettu, −/+ ja automaattiset nostot/laskut liikkuvat vain näiden arvojen välillä. Treenin aikana voit myös napauttaa painoa ja kirjoittaa minkä tahansa arvon käsin.",
 "Ağırlık: bir sonraki antrenmanda kullanacağın kilo. Artış: hedefi tutturduğunda eklenecek kilo. Kademe alanı sadece pinli makinelerde (Biceps, Triceps) görünür — o makinede gerçekten seçilebilen en küçük adım. Kademe, ağırlığın %10'undan büyükse hareket kaba kademe moduna geçer: ağırlık her antrenman artmaz, önce tekrarlar tavana çıkar, sonra tek seferde bir kademe atlanır. Plakalı makineler bu moda hiç girmez.": "Paino: seuraavassa treenissä käyttämäsi paino. Nousu: tavoitteen saavuttamisen jälkeen lisättävä paino. Askel-kenttä näkyy vain pinnikuormitteisilla laitteilla (Biceps, Triceps) — pienin askel, jonka laitteessa voi oikeasti valita. Jos askel on yli 10 % painosta, liike siirtyy iso askel -tilaan: paino ei nouse joka treenillä, vaan toistot nousevat ensin huippuun ja sitten paino hyppää yhden askeleen kerralla. Levypainolaitteet eivät koskaan käytä tätä tilaa.",
 "Plakalar": "Levyt",
